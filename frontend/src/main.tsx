@@ -195,7 +195,9 @@ function App() {
                   () => api('/resume/intent', 'POST', {allow_model: state.model.configured}), next => {
                     setPrefs(next.preferences); setGroup(visibleResult(next.results));
                   })}>{state.model.configured ? '用 AI 识别并筛选岗位' : '按简历意向筛选岗位'}</button>
-              </> : <p className="muted">未识别到明确意向，可在下方选择目标岗位。</p>}
+              </> : <p className="muted">{state.preferences.role
+                ? `简历里没写明求职意向，已按简历内容推测方向为「${state.preferences.role}」，可在下方调整。`
+                : '未识别到明确意向，可在下方选择目标岗位。'}</p>}
             </div>}
             <p className="muted privacy"><ShieldCheck size={14}/>会话有效期 24 小时，可随时清除。请先移除不必要的身份信息。</p>
           </section>

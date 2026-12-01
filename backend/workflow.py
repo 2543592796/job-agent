@@ -11,7 +11,7 @@ from typing_extensions import TypedDict
 
 from backend.domain import Preferences, Profile
 from backend.llm import Plan
-from backend.matching import ROLE_ALIASES, answer, infer_role, question_intent, salary_intent
+from backend.matching import ROLE_ALIASES, answer, infer_role, matches_role, question_intent, salary_intent
 from backend.resumes import similarity, vector
 
 FILTER_ALIASES = {
@@ -141,6 +141,13 @@ class CareerWorkflow:
             raise HTTPException(401, '会话已过期，请刷新页面')
         return state
 
+    def role_cities(self, prefs):
+        """筛选结果为 0 时，给出该方向实际有岗位的城市，方便用户马上换城市。"""
+        if not prefs.role:
+            return ()
+        return sorted({job.city for job in self.catalog.jobs.values()
+                       if matches_role(prefs.role, job.title, job.category)})
+
     def resume_hints(self, parsed):
         """从简历推断初始筛选条件：先看求职意向，再看正文关键词，最后回落简历最相似的岗位方向。"""
         excerpt = parsed.get('intent_excerpt', '')
@@ -264,7 +271,9 @@ class CareerWorkflow:
             selected = next((row for rows in results.values() for row in rows if row['id'] == target), None)
             state['selected'] = selected['id'] if selected else None
             if can_explain:
-                reply = answer(intent, prefs, results, selected, self.catalog.demo, plan.tips if plan else ())
+                cities = () if results['eligible'] else self.role_cities(prefs)
+                reply = answer(intent, prefs, results, selected, self.catalog.demo,
+                               plan.tips if plan else (), cities)
             else:
                 reply = '暂未将这段意向对应到可用筛选项，请手动选择岗位偏好。'
             messages.append({'role': 'agent', 'text': reply, 'model_assisted': model_assisted, 'intent': intent, 'id': message_id})
