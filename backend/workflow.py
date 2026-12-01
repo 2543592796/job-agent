@@ -11,7 +11,8 @@ from typing_extensions import TypedDict
 
 from backend.domain import Preferences, Profile
 from backend.llm import Plan
-from backend.matching import ROLE_ALIASES, answer, question_intent, salary_intent
+from backend.matching import ROLE_ALIASES, answer, infer_role, question_intent, salary_intent
+from backend.resumes import similarity, vector
 
 FILTER_ALIASES = {
     'role': ROLE_ALIASES,
@@ -20,7 +21,11 @@ FILTER_ALIASES = {
 DIRECT_RECOMMEND = re.compile(r'(?:你好[，,！!\s]*)?(?:请\s*)?(?:帮我\s*)?推荐(?:一些|几个)?(?:合适的)?岗位[。！!？?\s]*')
 AMBIGUOUS_ROLE = re.compile(r'不考虑|不想|不希望|不接受|不要|不看|不是|排除|除了|或者|或是')
 COMMON_CITIES = ('北京', '上海', '广州', '深圳', '杭州', '成都', '武汉', '南京', '西安', '重庆',
-                 '天津', '苏州', '青岛', '郑州', '长沙', '合肥')
+                 '天津', '苏州', '青岛', '郑州', '长沙', '合肥', '厦门', '宁波', '无锡', '济南',
+                 '大连', '福州', '东莞', '佛山', '昆明', '南昌', '石家庄', '太原', '贵阳', '兰州',
+                 '常州', '温州', '烟台', '徐州', '许昌')
+CITY_INTENT = re.compile(r'(?:期望城市|意向城市|期望工作城?市?|意向工作城?市?|期望工作地[点区]?|意向工作地[点区]?'
+                         r'|工作地点|期望地点|目标城市)\s*[:：]?\s*([^\n，,。；;|]{2,20})')
 
 
 def preference_updates(message, options):
@@ -136,16 +141,55 @@ class CareerWorkflow:
             raise HTTPException(401, '会话已过期，请刷新页面')
         return state
 
+    def resume_hints(self, parsed):
+        """从简历推断初始筛选条件：先看求职意向，再看正文关键词，最后回落简历最相似的岗位方向。"""
+        excerpt = parsed.get('intent_excerpt', '')
+        body = ' '.join(chunk['text'] for chunk in parsed['chunks'][:120])
+        role = preference_updates(excerpt, self.options).get('role') or infer_role(excerpt)
+        if not role:
+            role = infer_role(body)
+        if not role:
+            role = self.closest_role(parsed)
+        return {'role': role, 'city': self.resume_city(body)}
+
+    def closest_role(self, parsed):
+        query = vector(' '.join(chunk['text'] for chunk in parsed['chunks']))
+        best_role, best_score = '', 0.0
+        for job in self.catalog.dataset.jobs:
+            score = similarity(query, self.catalog.vectors[job.id])
+            if score > best_score:
+                best_role, best_score = job.category, score
+        return best_role
+
+    def resume_city(self, text):
+        """只从「期望城市 / 工作地点」这类明确表述里取城市，避免把学校所在地当成意向城市。"""
+        if not text:
+            return ''
+        match = CITY_INTENT.search(text)
+        if not match:
+            return ''
+        value = match[1]
+        cities = [city for city in self.options['city'] if city in value or city.removesuffix('市') in value]
+        return max(cities, key=len) if cities else ''
+
     def store_resume(self, turn: Turn, runtime: Runtime[SessionContext]):
         parsed = turn['parsed_resume']
 
         def replace(state):
             state.update(resume=parsed, resume_revision=secrets.token_hex(8), profile=Profile().model_dump(),
                          messages=[], selected=None)
-            if not state['preferences']['role']:
-                role = preference_updates(parsed.get('intent_excerpt', ''), self.options).get('role')
-                if role:
-                    state['preferences']['role'] = role
+            hints = self.resume_hints(parsed)
+            # 换简历即以新简历的意向为准，覆盖上一次简历推断出的筛选条件。
+            for field in ('role', 'city'):
+                state['preferences'][field] = hints[field] or ''
+            state['preferences']['salary_min'] = None
+            # 推断值只在能筛出足够岗位时保留：只剩一条时先放宽城市，避免导入后像“没有数据”。
+            for field, least in (('city', 2), ('role', 1)):
+                if not state['preferences'][field]:
+                    continue
+                prefs = Preferences.model_validate(state['preferences'])
+                if len(self.catalog.search(Profile(), prefs, parsed)['eligible']) < least:
+                    state['preferences'][field] = ''
 
         return {'response': self.snapshot(self.change(runtime.context.token, replace))}
 

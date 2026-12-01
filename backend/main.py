@@ -48,7 +48,9 @@ class IntentInput(BaseModel):
 
 
 def create_app(dataset_path=None, db_path=None, model_agent=None):
-    dataset_path = Path(dataset_path or os.getenv('JOB_DATASET') or ROOT / 'data/technical-jobs.json')
+    demo_dataset = ROOT / 'data/demo.json'
+    fallback = demo_dataset if demo_dataset.exists() else ROOT / 'data/technical-jobs.json'
+    dataset_path = Path(dataset_path or os.getenv('JOB_DATASET') or fallback)
     db_path = Path(db_path or os.getenv('AGENT_DB', ROOT / 'runtime/sessions.sqlite'))
     secure = os.getenv('SECURE_COOKIE', '0') == '1'
     catalog = Catalog(Dataset.model_validate_json(dataset_path.read_bytes()))

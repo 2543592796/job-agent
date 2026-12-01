@@ -40,7 +40,7 @@ class CollectionTests(TestCase):
                 self.assertEqual(snapshot['data']['mode'], 'authorized')
                 # This works for future snapshots that also contain backend jobs.
                 reply = client.post('/api/chat', json={'message': '只找后端开发'}).json()
-                self.assertEqual(reply['preferences']['role'], '后端')
+                self.assertEqual(reply['preferences']['role'], '后端开发')
                 for rows in reply['results'].values():
                     for row in rows:
                         self.assertEqual(row['category'], '后端开发')

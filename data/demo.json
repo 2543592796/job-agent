@@ -1,7 +1,7 @@
 {
   "mode": "demo",
-  "coverage": "17 条合成测试岗位，覆盖北京、上海、深圳、广州、杭州和许昌的校招、实习与社招，含薪资区间。",
-  "collected_at": "2026-12-01T18:20:00+08:00",
+  "coverage": "109 条合成测试岗位，覆盖 19 个城市（上海、北京、南京、合肥、天津、宁波、广州、成都、杭州、武汉、济南、深圳、苏州、西安、许昌、郑州、重庆、长沙、青岛），含信息技术、工程制造、财经、文教传媒、医卫等方向的校招、实习与社招，均带薪资区间。",
+  "collected_at": "2026-12-01T22:10:00+08:00",
   "jobs": [
     {
       "id": "backend-bj",
@@ -629,6 +629,3920 @@
           "field": "experience_years",
           "label": "3 年以上相关经验",
           "years_min": 3
+        }
+      ]
+    },
+    {
+      "id": "account-sh",
+      "title": "会计核算专员",
+      "employer": "明衡会计师事务所（示例）",
+      "employer_type": "民营企业",
+      "city": "上海",
+      "salary": "8-12K·13薪",
+      "recruiting": "校招",
+      "category": "财务会计",
+      "description": "负责日常账务处理、凭证编制与月度结账，参与客户企业的财务报表编制和税务申报",
+      "skills": [
+        "会计学",
+        "财务报表",
+        "用友/金蝶",
+        "税务申报"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "本科及以上",
+          "degree_min": "本科"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：会计学、财务管理、审计学",
+          "allowed": [
+            "会计学",
+            "财务管理",
+            "审计学"
+          ]
+        },
+        {
+          "field": "graduation_year",
+          "label": "限 2027 届",
+          "allowed": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "audit-bj",
+      "title": "审计助理",
+      "employer": "中审联合会计师事务所（示例）",
+      "employer_type": "民营企业",
+      "city": "北京",
+      "salary": "7-10K·13薪",
+      "recruiting": "校招",
+      "category": "财务会计",
+      "description": "协助项目组完成年报审计底稿、函证与盘点，整理审计证据并出具初步意见",
+      "skills": [
+        "审计",
+        "Excel",
+        "底稿编制",
+        "CPA 备考"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "本科及以上",
+          "degree_min": "本科"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：审计学、会计学、财务管理",
+          "allowed": [
+            "审计学",
+            "会计学",
+            "财务管理"
+          ]
+        },
+        {
+          "field": "graduation_year",
+          "label": "限 2027 届",
+          "allowed": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cost-wh",
+      "title": "成本会计",
+      "employer": "江城制造集团（示例）",
+      "employer_type": "地方国企",
+      "city": "武汉",
+      "salary": "9-13K·14薪",
+      "recruiting": "社招",
+      "category": "财务会计",
+      "description": "负责产品成本核算与分析，编制成本报表，参与存货盘点与成本改善项目",
+      "skills": [
+        "成本核算",
+        "成本分析",
+        "ERP",
+        "存货管理"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "本科及以上",
+          "degree_min": "本科"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：会计学、财务管理",
+          "allowed": [
+            "会计学",
+            "财务管理"
+          ]
+        },
+        {
+          "field": "experience_years",
+          "label": "2 年以上相关经验",
+          "years_min": 2
+        }
+      ]
+    },
+    {
+      "id": "finance-gz",
+      "title": "财务管培生",
+      "employer": "南方控股集团（示例）",
+      "employer_type": "央企",
+      "city": "广州",
+      "salary": "8-11K·14薪",
+      "recruiting": "校招",
+      "category": "财务会计",
+      "description": "在核算、资金、税务、预算岗位轮岗，两年后定岗财务分析或资金管理方向",
+      "skills": [
+        "财务分析",
+        "预算管理",
+        "资金管理",
+        "Excel"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "本科及以上",
+          "degree_min": "本科"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：会计学、财务管理、金融学",
+          "allowed": [
+            "会计学",
+            "财务管理",
+            "金融学"
+          ]
+        },
+        {
+          "field": "graduation_year",
+          "label": "限 2027 届",
+          "allowed": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hr-sz",
+      "title": "人力资源专员（招聘方向）",
+      "employer": "启元科技（示例）",
+      "employer_type": "民营企业",
+      "city": "深圳",
+      "salary": "8-12K·13薪",
+      "recruiting": "校招",
+      "category": "人力资源",
+      "description": "负责技术与职能岗位的招聘全流程，维护候选人库，参与校园招聘项目落地",
+      "skills": [
+        "招聘",
+        "面试组织",
+        "渠道运营",
+        "Excel"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "本科及以上",
+          "degree_min": "本科"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：人力资源管理、心理学、工商管理",
+          "allowed": [
+            "人力资源管理",
+            "心理学",
+            "工商管理"
+          ]
+        },
+        {
+          "field": "graduation_year",
+          "label": "限 2027 届",
+          "allowed": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hrbp-sh",
+      "title": "HRBP 助理",
+      "employer": "柏仕电子（中国）（示例）",
+      "employer_type": "外资企业",
+      "city": "上海",
+      "salary": "9-13K·14薪",
+      "recruiting": "校招",
+      "category": "人力资源",
+      "description": "支持业务部门的人员编制、绩效与员工关系工作，组织团队建设与培训活动",
+      "skills": [
+        "HRBP",
+        "员工关系",
+        "绩效管理",
+        "英语"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "本科及以上",
+          "degree_min": "本科"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：人力资源管理、工商管理",
+          "allowed": [
+            "人力资源管理",
+            "工商管理"
+          ]
+        },
+        {
+          "field": "graduation_year",
+          "label": "限 2027 届",
+          "allowed": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "comp-nj",
+      "title": "薪酬绩效专员",
+      "employer": "金陵能源（示例）",
+      "employer_type": "地方国企",
+      "city": "南京",
+      "salary": "10-14K·14薪",
+      "recruiting": "社招",
+      "category": "人力资源",
+      "description": "负责月度薪酬核算、社保公积金办理与绩效数据统计，输出人力成本分析",
+      "skills": [
+        "薪酬核算",
+        "绩效考核",
+        "社保公积金",
+        "数据分析"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "本科及以上",
+          "degree_min": "本科"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：人力资源管理、劳动与社会保障、会计学",
+          "allowed": [
+            "人力资源管理",
+            "劳动与社会保障",
+            "会计学"
+          ]
+        },
+        {
+          "field": "experience_years",
+          "label": "2 年以上相关经验",
+          "years_min": 2
+        }
+      ]
+    },
+    {
+      "id": "mkt-gz",
+      "title": "市场推广专员",
+      "employer": "粤彩消费品（示例）",
+      "employer_type": "民营企业",
+      "city": "广州",
+      "salary": "7-11K·13薪",
+      "recruiting": "校招",
+      "category": "市场营销",
+      "description": "负责区域市场活动策划与执行，对接渠道与媒体资源，跟踪投放效果并复盘",
+      "skills": [
+        "市场推广",
+        "活动策划",
+        "数据复盘",
+        "文案"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "本科及以上",
+          "degree_min": "本科"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：市场营销、广告学、新闻学",
+          "allowed": [
+            "市场营销",
+            "广告学",
+            "新闻学"
+          ]
+        },
+        {
+          "field": "graduation_year",
+          "label": "限 2027 届",
+          "allowed": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "brand-hz",
+      "title": "品牌新媒体运营",
+      "employer": "云栖文创（示例）",
+      "employer_type": "民营企业",
+      "city": "杭州",
+      "salary": "8-12K·13薪",
+      "recruiting": "校招",
+      "category": "市场营销",
+      "description": "负责品牌在小红书、抖音、公众号的内容运营，策划选题并跟踪内容转化数据",
+      "skills": [
+        "新媒体运营",
+        "内容策划",
+        "短视频",
+        "用户增长"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "本科及以上",
+          "degree_min": "本科"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：市场营销、新闻学、汉语言文学",
+          "allowed": [
+            "市场营销",
+            "新闻学",
+            "汉语言文学"
+          ]
+        },
+        {
+          "field": "graduation_year",
+          "label": "限 2027 届",
+          "allowed": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mktmgr-cd",
+      "title": "市场营销经理",
+      "employer": "西岭食品（中国）（示例）",
+      "employer_type": "外资企业",
+      "city": "成都",
+      "salary": "15-22K·14薪",
+      "recruiting": "社招",
+      "category": "市场营销",
+      "description": "制定西南区域年度市场策略，管理市场预算与团队，评估活动投入产出",
+      "skills": [
+        "市场策略",
+        "预算管理",
+        "团队管理",
+        "渠道拓展"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "本科及以上",
+          "degree_min": "本科"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：市场营销、工商管理",
+          "allowed": [
+            "市场营销",
+            "工商管理"
+          ]
+        },
+        {
+          "field": "experience_years",
+          "label": "3 年以上相关经验",
+          "years_min": 3
+        }
+      ]
+    },
+    {
+      "id": "sales-sz",
+      "title": "大客户销售管培生",
+      "employer": "智联云服（示例）",
+      "employer_type": "民营企业",
+      "city": "深圳",
+      "salary": "6-9K+提成",
+      "recruiting": "校招",
+      "category": "销售",
+      "description": "面向企业客户销售数字化服务，负责客户拜访、方案讲解与合同跟进",
+      "skills": [
+        "客户开发",
+        "方案讲解",
+        "商务谈判",
+        "CRM"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "本科及以上",
+          "degree_min": "本科"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：市场营销、工商管理、不限",
+          "allowed": [
+            "市场营销",
+            "工商管理",
+            "不限"
+          ]
+        },
+        {
+          "field": "graduation_year",
+          "label": "限 2027 届",
+          "allowed": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "channel-zz",
+      "title": "渠道销售代表",
+      "employer": "中原重工销售公司（示例）",
+      "employer_type": "地方国企",
+      "city": "郑州",
+      "salary": "7-10K·13薪",
+      "recruiting": "校招",
+      "category": "销售",
+      "description": "负责区域经销商的开发与维护，跟进订单交付与回款，收集竞品信息",
+      "skills": [
+        "渠道管理",
+        "客户维护",
+        "订单跟进",
+        "市场调研"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "大专及以上",
+          "degree_min": "大专"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：市场营销、机械工程、不限",
+          "allowed": [
+            "市场营销",
+            "机械工程",
+            "不限"
+          ]
+        },
+        {
+          "field": "graduation_year",
+          "label": "限 2027 届",
+          "allowed": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "legal-bj",
+      "title": "法务专员",
+      "employer": "国信实业集团（示例）",
+      "employer_type": "央企",
+      "city": "北京",
+      "salary": "10-15K·14薪",
+      "recruiting": "校招",
+      "category": "法务",
+      "description": "负责合同审核、法律风险提示与诉讼案件协助，参与合规制度修订",
+      "skills": [
+        "合同审核",
+        "法律检索",
+        "合规",
+        "诉讼协助"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "本科及以上",
+          "degree_min": "本科"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：法学、民商法",
+          "allowed": [
+            "法学",
+            "民商法"
+          ]
+        },
+        {
+          "field": "graduation_year",
+          "label": "限 2027 届",
+          "allowed": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "compliance-sh",
+      "title": "合规风控助理",
+      "employer": "安永合信咨询（示例）",
+      "employer_type": "外资企业",
+      "city": "上海",
+      "salary": "11-16K·14薪",
+      "recruiting": "校招",
+      "category": "法务",
+      "description": "协助反商业贿赂与数据合规项目，整理合规文件并支持内部审计",
+      "skills": [
+        "合规审查",
+        "风险识别",
+        "尽职调查",
+        "英语"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "本科及以上",
+          "degree_min": "本科"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：法学、国际经济法、审计学",
+          "allowed": [
+            "法学",
+            "国际经济法",
+            "审计学"
+          ]
+        },
+        {
+          "field": "graduation_year",
+          "label": "限 2027 届",
+          "allowed": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mech-sz",
+      "title": "机械结构设计工程师",
+      "employer": "恒瑞精密（示例）",
+      "employer_type": "民营企业",
+      "city": "苏州",
+      "salary": "12-18K·14薪",
+      "recruiting": "校招",
+      "category": "机械工程",
+      "description": "负责自动化设备的结构方案设计与三维建模，输出装配图与零件图并跟进样机试制",
+      "skills": [
+        "SolidWorks",
+        "AutoCAD",
+        "结构设计",
+        "公差配合"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "本科及以上",
+          "degree_min": "本科"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：机械设计制造及其自动化、机械工程、车辆工程",
+          "allowed": [
+            "机械设计制造及其自动化",
+            "机械工程",
+            "车辆工程"
+          ]
+        },
+        {
+          "field": "graduation_year",
+          "label": "限 2027 届",
+          "allowed": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "process-qd",
+      "title": "工艺工程师",
+      "employer": "海岳重工（示例）",
+      "employer_type": "地方国企",
+      "city": "青岛",
+      "salary": "10-15K·14薪",
+      "recruiting": "校招",
+      "category": "机械工程",
+      "description": "编制装配与机加工艺文件，解决现场工艺问题，推动工艺改进与降本",
+      "skills": [
+        "工艺编制",
+        "机加工艺",
+        "现场改善",
+        "CAD"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "本科及以上",
+          "degree_min": "本科"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：机械工程、材料成型及控制工程、工业工程",
+          "allowed": [
+            "机械工程",
+            "材料成型及控制工程",
+            "工业工程"
+          ]
+        },
+        {
+          "field": "graduation_year",
+          "label": "限 2027 届",
+          "allowed": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mechmgr-cs",
+      "title": "机械设备工程师",
+      "employer": "湘江装备（示例）",
+      "employer_type": "央企",
+      "city": "长沙",
+      "salary": "11-16K·14薪",
+      "recruiting": "社招",
+      "category": "机械工程",
+      "description": "负责生产线设备的安装调试与预防性维护，编制设备点检标准并处理故障",
+      "skills": [
+        "设备维护",
+        "PLC",
+        "故障诊断",
+        "点检管理"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "本科及以上",
+          "degree_min": "本科"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：机械工程、机电一体化",
+          "allowed": [
+            "机械工程",
+            "机电一体化"
+          ]
+        },
+        {
+          "field": "experience_years",
+          "label": "2 年以上相关经验",
+          "years_min": 2
+        }
+      ]
+    },
+    {
+      "id": "civil-xa",
+      "title": "土建施工员",
+      "employer": "中铁西部建设（示例）",
+      "employer_type": "央企",
+      "city": "西安",
+      "salary": "9-13K·13薪",
+      "recruiting": "校招",
+      "category": "土木建筑",
+      "description": "负责施工现场技术交底、进度与质量管理，配合完成资料归档与验收",
+      "skills": [
+        "施工管理",
+        "测量放线",
+        "CAD",
+        "工程资料"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "大专及以上",
+          "degree_min": "大专"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：土木工程、工程管理、建筑工程技术",
+          "allowed": [
+            "土木工程",
+            "工程管理",
+            "建筑工程技术"
+          ]
+        },
+        {
+          "field": "graduation_year",
+          "label": "限 2027 届",
+          "allowed": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cost-cq",
+      "title": "工程造价员",
+      "employer": "渝州城建集团（示例）",
+      "employer_type": "地方国企",
+      "city": "重庆",
+      "salary": "8-12K·13薪",
+      "recruiting": "校招",
+      "category": "土木建筑",
+      "description": "编制工程量清单与预算，参与结算审核与变更签证管理",
+      "skills": [
+        "工程预算",
+        "广联达",
+        "清单计价",
+        "结算审核"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "本科及以上",
+          "degree_min": "本科"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：工程造价、土木工程、工程管理",
+          "allowed": [
+            "工程造价",
+            "土木工程",
+            "工程管理"
+          ]
+        },
+        {
+          "field": "graduation_year",
+          "label": "限 2027 届",
+          "allowed": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "struct-tj",
+      "title": "结构设计工程师",
+      "employer": "津筑设计院（示例）",
+      "employer_type": "民营企业",
+      "city": "天津",
+      "salary": "12-18K·14薪",
+      "recruiting": "校招",
+      "category": "土木建筑",
+      "description": "负责民用建筑结构方案与施工图设计，进行结构计算与专业配合",
+      "skills": [
+        "结构计算",
+        "PKPM",
+        "施工图设计",
+        "混凝土结构"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "硕士及以上",
+          "degree_min": "硕士"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：结构工程、土木工程",
+          "allowed": [
+            "结构工程",
+            "土木工程"
+          ]
+        },
+        {
+          "field": "graduation_year",
+          "label": "限 2027 届",
+          "allowed": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chem-nj",
+      "title": "化工工艺工程师",
+      "employer": "金陵石化工程（示例）",
+      "employer_type": "地方国企",
+      "city": "南京",
+      "salary": "11-16K·14薪",
+      "recruiting": "校招",
+      "category": "化工材料",
+      "description": "负责装置工艺流程设计与优化，编制工艺包并参与现场开车调试",
+      "skills": [
+        "化工工艺",
+        "Aspen Plus",
+        "工艺设计",
+        "安全评估"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "本科及以上",
+          "degree_min": "本科"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：化学工程与工艺、应用化学",
+          "allowed": [
+            "化学工程与工艺",
+            "应用化学"
+          ]
+        },
+        {
+          "field": "graduation_year",
+          "label": "限 2027 届",
+          "allowed": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "material-hf",
+      "title": "材料研发工程师",
+      "employer": "合材新科（示例）",
+      "employer_type": "民营企业",
+      "city": "合肥",
+      "salary": "13-20K·14薪",
+      "recruiting": "校招",
+      "category": "化工材料",
+      "description": "负责锂电正极材料的配方开发与性能验证，设计实验并输出分析报告",
+      "skills": [
+        "材料研发",
+        "电化学测试",
+        "SEM/XRD",
+        "实验设计"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "硕士及以上",
+          "degree_min": "硕士"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：材料科学与工程、高分子材料、化学",
+          "allowed": [
+            "材料科学与工程",
+            "高分子材料",
+            "化学"
+          ]
+        },
+        {
+          "field": "graduation_year",
+          "label": "限 2027 届",
+          "allowed": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lab-tj",
+      "title": "化验分析员",
+      "employer": "渤海化工（示例）",
+      "employer_type": "地方国企",
+      "city": "天津",
+      "salary": "7-10K·13薪",
+      "recruiting": "校招",
+      "category": "化工材料",
+      "description": "负责原料与成品的理化检验，维护分析仪器并记录检测数据",
+      "skills": [
+        "理化检验",
+        "色谱分析",
+        "仪器维护",
+        "检测报告"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "大专及以上",
+          "degree_min": "大专"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：应用化工技术、工业分析与检验、化学",
+          "allowed": [
+            "应用化工技术",
+            "工业分析与检验",
+            "化学"
+          ]
+        },
+        {
+          "field": "graduation_year",
+          "label": "限 2027 届",
+          "allowed": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pharm-sh",
+      "title": "药物制剂研究员",
+      "employer": "和元生物医药（示例）",
+      "employer_type": "民营企业",
+      "city": "上海",
+      "salary": "14-20K·14薪",
+      "recruiting": "校招",
+      "category": "生物医药",
+      "description": "负责固体制剂处方筛选与工艺放大，撰写实验记录与申报资料",
+      "skills": [
+        "制剂工艺",
+        "处方筛选",
+        "GMP",
+        "文献检索"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "硕士及以上",
+          "degree_min": "硕士"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：药学、药物制剂、制药工程",
+          "allowed": [
+            "药学",
+            "药物制剂",
+            "制药工程"
+          ]
+        },
+        {
+          "field": "graduation_year",
+          "label": "限 2027 届",
+          "allowed": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cra-bj",
+      "title": "临床研究助理（CRA）",
+      "employer": "诺华康健（中国）（示例）",
+      "employer_type": "外资企业",
+      "city": "北京",
+      "salary": "11-16K·14薪",
+      "recruiting": "校招",
+      "category": "生物医药",
+      "description": "负责临床试验中心的监查与数据核查，跟进受试者入组与不良事件上报",
+      "skills": [
+        "临床研究",
+        "GCP",
+        "数据核查",
+        "英语"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "本科及以上",
+          "degree_min": "本科"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：临床医学、药学、生物医学工程",
+          "allowed": [
+            "临床医学",
+            "药学",
+            "生物医学工程"
+          ]
+        },
+        {
+          "field": "graduation_year",
+          "label": "限 2027 届",
+          "allowed": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bio-sz",
+      "title": "生物技术实验员",
+      "employer": "苏州生物医药产业园（示例）",
+      "employer_type": "民营企业",
+      "city": "苏州",
+      "salary": "8-12K·13薪",
+      "recruiting": "校招",
+      "category": "生物医药",
+      "description": "负责细胞培养、分子克隆与蛋白纯化实验，维护实验室日常运行",
+      "skills": [
+        "细胞培养",
+        "分子克隆",
+        "蛋白纯化",
+        "实验记录"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "本科及以上",
+          "degree_min": "本科"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：生物技术、生物工程、生物科学",
+          "allowed": [
+            "生物技术",
+            "生物工程",
+            "生物科学"
+          ]
+        },
+        {
+          "field": "graduation_year",
+          "label": "限 2027 届",
+          "allowed": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nurse-wh",
+      "title": "临床护士",
+      "employer": "江城中心医院（示例）",
+      "employer_type": "事业单位",
+      "city": "武汉",
+      "salary": "8-12K·13薪",
+      "recruiting": "校招",
+      "category": "医学护理",
+      "description": "负责病区患者日常护理、用药执行与健康宣教，参与护理质量改进",
+      "skills": [
+        "基础护理",
+        "静脉穿刺",
+        "护理记录",
+        "护患沟通"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "大专及以上",
+          "degree_min": "大专"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：护理学、护理",
+          "allowed": [
+            "护理学",
+            "护理"
+          ]
+        },
+        {
+          "field": "graduation_year",
+          "label": "限 2027 届",
+          "allowed": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "labmed-cd",
+      "title": "医学检验技师",
+      "employer": "锦官城人民医院（示例）",
+      "employer_type": "事业单位",
+      "city": "成都",
+      "salary": "9-13K·13薪",
+      "recruiting": "校招",
+      "category": "医学护理",
+      "description": "负责临检、生化与免疫项目检测，维护仪器并参与室内质控",
+      "skills": [
+        "医学检验",
+        "生化检测",
+        "仪器操作",
+        "质量控制"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "本科及以上",
+          "degree_min": "本科"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：医学检验技术、临床医学",
+          "allowed": [
+            "医学检验技术",
+            "临床医学"
+          ]
+        },
+        {
+          "field": "graduation_year",
+          "label": "限 2027 届",
+          "allowed": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "teacher-cd",
+      "title": "中学数学教师",
+      "employer": "锦江区教育局属中学（示例）",
+      "employer_type": "事业单位",
+      "city": "成都",
+      "salary": "9-14K·13薪",
+      "recruiting": "校招",
+      "category": "教师教育",
+      "description": "承担初中数学教学与班级管理，参与教研活动与校本课程开发",
+      "skills": [
+        "数学教学",
+        "班级管理",
+        "教案设计",
+        "教师资格证"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "本科及以上",
+          "degree_min": "本科"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：数学与应用数学、教育学、学科教学（数学）",
+          "allowed": [
+            "数学与应用数学",
+            "教育学",
+            "学科教学（数学）"
+          ]
+        },
+        {
+          "field": "graduation_year",
+          "label": "限 2027 届",
+          "allowed": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "curriculum-xa",
+      "title": "课程教研员",
+      "employer": "长安教育科技（示例）",
+      "employer_type": "民营企业",
+      "city": "西安",
+      "salary": "8-12K·13薪",
+      "recruiting": "校招",
+      "category": "教师教育",
+      "description": "负责学科课程内容研发与讲义编写，跟进教学效果并迭代课程体系",
+      "skills": [
+        "课程设计",
+        "教研",
+        "讲义编写",
+        "教学评估"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "本科及以上",
+          "degree_min": "本科"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：教育学、汉语言文学、数学与应用数学",
+          "allowed": [
+            "教育学",
+            "汉语言文学",
+            "数学与应用数学"
+          ]
+        },
+        {
+          "field": "graduation_year",
+          "label": "限 2027 届",
+          "allowed": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "english-cs",
+      "title": "英语讲师",
+      "employer": "湘麓培训学校（示例）",
+      "employer_type": "民营企业",
+      "city": "长沙",
+      "salary": "9-15K·13薪",
+      "recruiting": "校招",
+      "category": "教师教育",
+      "description": "负责雅思/托福课程授课与学员答疑，参与教学内容打磨与试听转化",
+      "skills": [
+        "英语教学",
+        "雅思",
+        "课堂管理",
+        "课程研发"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "本科及以上",
+          "degree_min": "本科"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：英语、翻译、教育学",
+          "allowed": [
+            "英语",
+            "翻译",
+            "教育学"
+          ]
+        },
+        {
+          "field": "graduation_year",
+          "label": "限 2027 届",
+          "allowed": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trans-sh",
+      "title": "英语翻译",
+      "employer": "环宇国际贸易（示例）",
+      "employer_type": "外资企业",
+      "city": "上海",
+      "salary": "9-13K·13薪",
+      "recruiting": "校招",
+      "category": "翻译外语",
+      "description": "负责商务合同与技术资料的英汉互译，支持国际会议口译与对外沟通",
+      "skills": [
+        "英语笔译",
+        "英语口译",
+        "CATTI",
+        "商务英语"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "本科及以上",
+          "degree_min": "本科"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：翻译、英语、商务英语",
+          "allowed": [
+            "翻译",
+            "英语",
+            "商务英语"
+          ]
+        },
+        {
+          "field": "graduation_year",
+          "label": "限 2027 届",
+          "allowed": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trade-gz",
+      "title": "外贸业务员",
+      "employer": "粤海进出口（示例）",
+      "employer_type": "民营企业",
+      "city": "广州",
+      "salary": "7-11K+提成",
+      "recruiting": "校招",
+      "category": "翻译外语",
+      "description": "负责海外客户开发与订单跟进，处理询盘、报价与出货单据",
+      "skills": [
+        "外贸业务",
+        "英语",
+        "客户开发",
+        "单证处理"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "本科及以上",
+          "degree_min": "本科"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：国际经济与贸易、英语、商务英语",
+          "allowed": [
+            "国际经济与贸易",
+            "英语",
+            "商务英语"
+          ]
+        },
+        {
+          "field": "graduation_year",
+          "label": "限 2027 届",
+          "allowed": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ui-hz",
+      "title": "UI 设计师",
+      "employer": "拾光数字（示例）",
+      "employer_type": "民营企业",
+      "city": "杭州",
+      "salary": "12-18K·14薪",
+      "recruiting": "校招",
+      "category": "视觉设计",
+      "description": "负责移动端产品界面与设计规范建设，输出高保真稿并跟进开发还原",
+      "skills": [
+        "Figma",
+        "Sketch",
+        "交互设计",
+        "设计规范"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "本科及以上",
+          "degree_min": "本科"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：视觉传达设计、数字媒体艺术、工业设计",
+          "allowed": [
+            "视觉传达设计",
+            "数字媒体艺术",
+            "工业设计"
+          ]
+        },
+        {
+          "field": "graduation_year",
+          "label": "限 2027 届",
+          "allowed": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "graphic-sz",
+      "title": "平面设计师",
+      "employer": "盛视文化（示例）",
+      "employer_type": "民营企业",
+      "city": "深圳",
+      "salary": "8-12K·13薪",
+      "recruiting": "校招",
+      "category": "视觉设计",
+      "description": "负责品牌视觉物料、展会海报与电商详情页设计，配合活动落地",
+      "skills": [
+        "Photoshop",
+        "Illustrator",
+        "版式设计",
+        "品牌视觉"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "本科及以上",
+          "degree_min": "本科"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：视觉传达设计、艺术设计、广告学",
+          "allowed": [
+            "视觉传达设计",
+            "艺术设计",
+            "广告学"
+          ]
+        },
+        {
+          "field": "graduation_year",
+          "label": "限 2027 届",
+          "allowed": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "id-nb",
+      "title": "工业设计师",
+      "employer": "甬创家电（示例）",
+      "employer_type": "民营企业",
+      "city": "宁波",
+      "salary": "11-17K·14薪",
+      "recruiting": "校招",
+      "category": "视觉设计",
+      "description": "负责小家电产品外观与结构创新设计，输出效果图与手板跟进",
+      "skills": [
+        "工业设计",
+        "Rhino",
+        "KeyShot",
+        "手板跟进"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "本科及以上",
+          "degree_min": "本科"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：工业设计、产品设计",
+          "allowed": [
+            "工业设计",
+            "产品设计"
+          ]
+        },
+        {
+          "field": "graduation_year",
+          "label": "限 2027 届",
+          "allowed": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "editor-bj",
+      "title": "新媒体编辑",
+      "employer": "京华出版社（示例）",
+      "employer_type": "事业单位",
+      "city": "北京",
+      "salary": "8-12K·13薪",
+      "recruiting": "校招",
+      "category": "新闻传媒",
+      "description": "负责公众号与视频号内容选题、采写与排版，跟踪阅读与互动数据",
+      "skills": [
+        "内容编辑",
+        "选题策划",
+        "排版",
+        "数据复盘"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "本科及以上",
+          "degree_min": "本科"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：新闻学、汉语言文学、传播学",
+          "allowed": [
+            "新闻学",
+            "汉语言文学",
+            "传播学"
+          ]
+        },
+        {
+          "field": "graduation_year",
+          "label": "限 2027 届",
+          "allowed": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "content-sh",
+      "title": "内容策划",
+      "employer": "橙光传媒（示例）",
+      "employer_type": "民营企业",
+      "city": "上海",
+      "salary": "10-15K·14薪",
+      "recruiting": "校招",
+      "category": "新闻传媒",
+      "description": "负责品牌短视频与专题内容策划，对接拍摄团队并把控成片质量",
+      "skills": [
+        "内容策划",
+        "脚本撰写",
+        "短视频",
+        "项目管理"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "本科及以上",
+          "degree_min": "本科"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：广播电视编导、新闻学、广告学",
+          "allowed": [
+            "广播电视编导",
+            "新闻学",
+            "广告学"
+          ]
+        },
+        {
+          "field": "graduation_year",
+          "label": "限 2027 届",
+          "allowed": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scm-sz",
+      "title": "供应链专员",
+      "employer": "博世通供应链（示例）",
+      "employer_type": "外资企业",
+      "city": "苏州",
+      "salary": "9-13K·14薪",
+      "recruiting": "校招",
+      "category": "供应链物流",
+      "description": "负责物料需求计划与供应商交付跟踪，优化库存周转并处理异常",
+      "skills": [
+        "供应链管理",
+        "物料计划",
+        "库存管理",
+        "ERP"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "本科及以上",
+          "degree_min": "本科"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：物流管理、供应链管理、工业工程",
+          "allowed": [
+            "物流管理",
+            "供应链管理",
+            "工业工程"
+          ]
+        },
+        {
+          "field": "graduation_year",
+          "label": "限 2027 届",
+          "allowed": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buyer-gz",
+      "title": "采购工程师",
+      "employer": "珠江电子（示例）",
+      "employer_type": "地方国企",
+      "city": "广州",
+      "salary": "10-14K·14薪",
+      "recruiting": "校招",
+      "category": "供应链物流",
+      "description": "负责电子元器件寻源与比价谈判，管理供应商绩效与采购合同",
+      "skills": [
+        "供应商开发",
+        "比价谈判",
+        "合同管理",
+        "成本控制"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "本科及以上",
+          "degree_min": "本科"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：物流管理、采购管理、机械工程",
+          "allowed": [
+            "物流管理",
+            "采购管理",
+            "机械工程"
+          ]
+        },
+        {
+          "field": "graduation_year",
+          "label": "限 2027 届",
+          "allowed": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "logistics-nb",
+      "title": "物流运营专员",
+      "employer": "甬通国际物流（示例）",
+      "employer_type": "民营企业",
+      "city": "宁波",
+      "salary": "7-11K·13薪",
+      "recruiting": "校招",
+      "category": "供应链物流",
+      "description": "负责干线运输调度与仓储作业协调，跟踪时效并处理异常件",
+      "skills": [
+        "运输调度",
+        "仓储管理",
+        "WMS",
+        "时效跟踪"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "大专及以上",
+          "degree_min": "大专"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：物流管理、交通运输、国际贸易",
+          "allowed": [
+            "物流管理",
+            "交通运输",
+            "国际贸易"
+          ]
+        },
+        {
+          "field": "graduation_year",
+          "label": "限 2027 届",
+          "allowed": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "research-sh",
+      "title": "行业研究员",
+      "employer": "申沪证券研究所（示例）",
+      "employer_type": "民营企业",
+      "city": "上海",
+      "salary": "15-25K·16薪",
+      "recruiting": "校招",
+      "category": "金融投研",
+      "description": "负责消费/制造行业研究与公司深度报告撰写，搭建财务模型并参与路演支持",
+      "skills": [
+        "行业研究",
+        "财务建模",
+        "Wind",
+        "报告撰写"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "硕士及以上",
+          "degree_min": "硕士"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：金融学、经济学、会计学",
+          "allowed": [
+            "金融学",
+            "经济学",
+            "会计学"
+          ]
+        },
+        {
+          "field": "graduation_year",
+          "label": "限 2027 届",
+          "allowed": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "risk-sz",
+      "title": "风险管理专员",
+      "employer": "鹏城金控（示例）",
+      "employer_type": "地方国企",
+      "city": "深圳",
+      "salary": "12-18K·15薪",
+      "recruiting": "校招",
+      "category": "金融投研",
+      "description": "负责信用风险与市场风险指标监控，撰写风险分析报告并推动限额管理",
+      "skills": [
+        "风险管理",
+        "信用分析",
+        "数据分析",
+        "SQL"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "本科及以上",
+          "degree_min": "本科"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：金融学、统计学、经济学",
+          "allowed": [
+            "金融学",
+            "统计学",
+            "经济学"
+          ]
+        },
+        {
+          "field": "graduation_year",
+          "label": "限 2027 届",
+          "allowed": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bank-jn",
+      "title": "银行管理培训生",
+      "employer": "齐鲁银行（示例）",
+      "employer_type": "地方国企",
+      "city": "济南",
+      "salary": "8-12K·13薪",
+      "recruiting": "校招",
+      "category": "金融投研",
+      "description": "在柜面、客户经理与信贷岗位轮岗，培养综合金融业务能力",
+      "skills": [
+        "金融业务",
+        "客户服务",
+        "信贷流程",
+        "沟通表达"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "本科及以上",
+          "degree_min": "本科"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：金融学、经济学、会计学",
+          "allowed": [
+            "金融学",
+            "经济学",
+            "会计学"
+          ]
+        },
+        {
+          "field": "graduation_year",
+          "label": "限 2027 届",
+          "allowed": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "env-nj",
+      "title": "环境工程师（水处理）",
+      "employer": "金陵环保集团（示例）",
+      "employer_type": "地方国企",
+      "city": "南京",
+      "salary": "10-14K·14薪",
+      "recruiting": "校招",
+      "category": "环境工程",
+      "description": "负责污水处理工艺方案设计与运行调试，编制技术报告并配合验收",
+      "skills": [
+        "水处理工艺",
+        "A2O/膜法",
+        "AutoCAD",
+        "环境监测"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "本科及以上",
+          "degree_min": "本科"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：环境工程、给排水科学与工程、环境科学",
+          "allowed": [
+            "环境工程",
+            "给排水科学与工程",
+            "环境科学"
+          ]
+        },
+        {
+          "field": "graduation_year",
+          "label": "限 2027 届",
+          "allowed": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eia-zz",
+      "title": "环评技术员",
+      "employer": "中原环境咨询（示例）",
+      "employer_type": "民营企业",
+      "city": "郑州",
+      "salary": "8-12K·13薪",
+      "recruiting": "校招",
+      "category": "环境工程",
+      "description": "负责建设项目环境影响评价报告编制，开展现场踏勘与监测方案设计",
+      "skills": [
+        "环境影响评价",
+        "报告编制",
+        "现场踏勘",
+        "环境法规"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "本科及以上",
+          "degree_min": "本科"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：环境工程、环境科学",
+          "allowed": [
+            "环境工程",
+            "环境科学"
+          ]
+        },
+        {
+          "field": "graduation_year",
+          "label": "限 2027 届",
+          "allowed": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "admin-cs",
+      "title": "行政专员",
+      "employer": "湘投集团（示例）",
+      "employer_type": "地方国企",
+      "city": "长沙",
+      "salary": "7-10K·13薪",
+      "recruiting": "校招",
+      "category": "行政",
+      "description": "负责办公用品与固定资产管理、会议组织与公文流转，支持后勤保障",
+      "skills": [
+        "行政管理",
+        "公文写作",
+        "会务组织",
+        "资产管理"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "本科及以上",
+          "degree_min": "本科"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：行政管理、汉语言文学、工商管理",
+          "allowed": [
+            "行政管理",
+            "汉语言文学",
+            "工商管理"
+          ]
+        },
+        {
+          "field": "graduation_year",
+          "label": "限 2027 届",
+          "allowed": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "secretary-zz",
+      "title": "总经理办公室文秘",
+      "employer": "中岳能源（示例）",
+      "employer_type": "央企",
+      "city": "郑州",
+      "salary": "8-12K·13薪",
+      "recruiting": "校招",
+      "category": "行政",
+      "description": "负责领导日程安排、公文起草与会议纪要，协调各部门事项推进",
+      "skills": [
+        "公文写作",
+        "会议纪要",
+        "日程管理",
+        "沟通协调"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "本科及以上",
+          "degree_min": "本科"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：汉语言文学、行政管理、秘书学",
+          "allowed": [
+            "汉语言文学",
+            "行政管理",
+            "秘书学"
+          ]
+        },
+        {
+          "field": "graduation_year",
+          "label": "限 2027 届",
+          "allowed": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ops-cd",
+      "title": "运维工程师",
+      "employer": "天府云服（示例）",
+      "employer_type": "民营企业",
+      "city": "成都",
+      "salary": "12-18K·14薪",
+      "recruiting": "校招",
+      "category": "运维",
+      "description": "负责业务系统日常巡检、部署发布与故障处理，推进监控与自动化建设",
+      "skills": [
+        "Linux",
+        "Shell",
+        "Kubernetes",
+        "监控告警"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "本科及以上",
+          "degree_min": "本科"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：计算机科学与技术、软件工程、网络工程",
+          "allowed": [
+            "计算机科学与技术",
+            "软件工程",
+            "网络工程"
+          ]
+        },
+        {
+          "field": "graduation_year",
+          "label": "限 2027 届",
+          "allowed": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-xa",
+      "title": "网络安全工程师",
+      "employer": "长安信息（示例）",
+      "employer_type": "央企",
+      "city": "西安",
+      "salary": "13-20K·14薪",
+      "recruiting": "校招",
+      "category": "网络安全",
+      "description": "负责漏洞扫描与渗透测试、安全加固方案制定及应急响应处置",
+      "skills": [
+        "渗透测试",
+        "漏洞扫描",
+        "等级保护",
+        "应急响应"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "本科及以上",
+          "degree_min": "本科"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：网络空间安全、信息安全、计算机科学与技术",
+          "allowed": [
+            "网络空间安全",
+            "信息安全",
+            "计算机科学与技术"
+          ]
+        },
+        {
+          "field": "graduation_year",
+          "label": "限 2027 届",
+          "allowed": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "android-wh",
+      "title": "安卓开发工程师",
+      "employer": "光谷互联（示例）",
+      "employer_type": "民营企业",
+      "city": "武汉",
+      "salary": "15-22K·14薪",
+      "recruiting": "校招",
+      "category": "移动开发",
+      "description": "负责安卓客户端功能开发与性能优化，参与组件化架构与版本迭代",
+      "skills": [
+        "Kotlin",
+        "Android",
+        "组件化",
+        "性能优化"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "本科及以上",
+          "degree_min": "本科"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：计算机科学与技术、软件工程",
+          "allowed": [
+            "计算机科学与技术",
+            "软件工程"
+          ]
+        },
+        {
+          "field": "graduation_year",
+          "label": "限 2027 届",
+          "allowed": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pm-bj",
+      "title": "产品经理（校招）",
+      "employer": "字节跃动科技（示例）",
+      "employer_type": "民营企业",
+      "city": "北京",
+      "salary": "14-20K·15薪",
+      "recruiting": "校招",
+      "category": "产品经理",
+      "description": "负责用户需求调研与产品方案设计，撰写需求文档并推动研发落地",
+      "skills": [
+        "需求分析",
+        "产品设计",
+        "数据分析",
+        "原型设计"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "本科及以上",
+          "degree_min": "本科"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：计算机科学与技术、信息管理与信息系统、工商管理",
+          "allowed": [
+            "计算机科学与技术",
+            "信息管理与信息系统",
+            "工商管理"
+          ]
+        },
+        {
+          "field": "graduation_year",
+          "label": "限 2027 届",
+          "allowed": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fe-nj",
+      "title": "前端开发工程师",
+      "employer": "金陵数科（示例）",
+      "employer_type": "地方国企",
+      "city": "南京",
+      "salary": "13-19K·14薪",
+      "recruiting": "校招",
+      "category": "前端开发",
+      "description": "负责后台管理系统的前端开发与组件库建设，优化页面性能与交互体验",
+      "skills": [
+        "Vue",
+        "TypeScript",
+        "Webpack",
+        "组件库"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "本科及以上",
+          "degree_min": "本科"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：计算机科学与技术、软件工程、数字媒体技术",
+          "allowed": [
+            "计算机科学与技术",
+            "软件工程",
+            "数字媒体技术"
+          ]
+        },
+        {
+          "field": "graduation_year",
+          "label": "限 2027 届",
+          "allowed": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigdata-hf",
+      "title": "大数据开发工程师",
+      "employer": "合创数智（示例）",
+      "employer_type": "民营企业",
+      "city": "合肥",
+      "salary": "16-24K·14薪",
+      "recruiting": "校招",
+      "category": "数据工程",
+      "description": "负责离线与实时数仓开发，搭建数据链路并保障任务稳定性",
+      "skills": [
+        "Spark",
+        "Flink",
+        "Hive",
+        "数仓建模"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "本科及以上",
+          "degree_min": "本科"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：计算机科学与技术、数据科学与大数据技术、统计学",
+          "allowed": [
+            "计算机科学与技术",
+            "数据科学与大数据技术",
+            "统计学"
+          ]
+        },
+        {
+          "field": "graduation_year",
+          "label": "限 2027 届",
+          "allowed": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "embed-sz",
+      "title": "嵌入式软件工程师",
+      "employer": "苏嵌电子（示例）",
+      "employer_type": "民营企业",
+      "city": "苏州",
+      "salary": "14-20K·14薪",
+      "recruiting": "校招",
+      "category": "嵌入式软件",
+      "description": "负责 MCU 固件开发与驱动调试，参与硬件联调与量产问题定位",
+      "skills": [
+        "C 语言",
+        "STM32",
+        "FreeRTOS",
+        "驱动开发"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "本科及以上",
+          "degree_min": "本科"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：电子信息工程、自动化、计算机科学与技术",
+          "allowed": [
+            "电子信息工程",
+            "自动化",
+            "计算机科学与技术"
+          ]
+        },
+        {
+          "field": "graduation_year",
+          "label": "限 2027 届",
+          "allowed": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "qa-gz",
+      "title": "测试开发工程师",
+      "employer": "南方电网数字（示例）",
+      "employer_type": "央企",
+      "city": "广州",
+      "salary": "12-18K·14薪",
+      "recruiting": "校招",
+      "category": "软件测试",
+      "description": "负责接口与自动化测试框架建设，设计测试用例并跟踪缺陷闭环",
+      "skills": [
+        "自动化测试",
+        "Python",
+        "接口测试",
+        "缺陷管理"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "本科及以上",
+          "degree_min": "本科"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：软件工程、计算机科学与技术",
+          "allowed": [
+            "软件工程",
+            "计算机科学与技术"
+          ]
+        },
+        {
+          "field": "graduation_year",
+          "label": "限 2027 届",
+          "allowed": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fin-sh",
+      "title": "财务分析专员",
+      "employer": "欧瑞咨询（示例）",
+      "employer_type": "外资企业",
+      "city": "上海",
+      "salary": "11-16K·14薪",
+      "recruiting": "校招",
+      "category": "财务会计",
+      "description": "负责月度经营分析与管理报表编制，跟踪预算执行差异并提出改进建议",
+      "skills": [
+        "财务分析",
+        "管理报表",
+        "预算管理",
+        "Excel"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "本科及以上",
+          "degree_min": "本科"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：会计学、财务管理、金融学",
+          "allowed": [
+            "会计学",
+            "财务管理",
+            "金融学"
+          ]
+        },
+        {
+          "field": "graduation_year",
+          "label": "限 2027 届",
+          "allowed": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hr-sh",
+      "title": "招聘专员",
+      "employer": "澜途人力（示例）",
+      "employer_type": "民营企业",
+      "city": "上海",
+      "salary": "8-12K·13薪",
+      "recruiting": "校招",
+      "category": "人力资源",
+      "description": "负责互联网与制造业岗位的招聘交付，维护人才库并分析招聘漏斗数据",
+      "skills": [
+        "招聘",
+        "简历筛选",
+        "面试安排",
+        "数据统计"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "本科及以上",
+          "degree_min": "本科"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：人力资源管理、心理学、工商管理",
+          "allowed": [
+            "人力资源管理",
+            "心理学",
+            "工商管理"
+          ]
+        },
+        {
+          "field": "graduation_year",
+          "label": "限 2027 届",
+          "allowed": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fe-sh",
+      "title": "前端开发工程师",
+      "employer": "沪上云创（示例）",
+      "employer_type": "民营企业",
+      "city": "上海",
+      "salary": "15-23K·14薪",
+      "recruiting": "校招",
+      "category": "前端开发",
+      "description": "负责数据看板与中后台前端开发，封装通用组件并优化首屏性能",
+      "skills": [
+        "React",
+        "TypeScript",
+        "性能优化",
+        "组件化"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "本科及以上",
+          "degree_min": "本科"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：计算机科学与技术、软件工程、数字媒体技术",
+          "allowed": [
+            "计算机科学与技术",
+            "软件工程",
+            "数字媒体技术"
+          ]
+        },
+        {
+          "field": "graduation_year",
+          "label": "限 2027 届",
+          "allowed": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polymer-sh",
+      "title": "高分子材料工程师",
+      "employer": "华东新材（示例）",
+      "employer_type": "外资企业",
+      "city": "上海",
+      "salary": "13-19K·14薪",
+      "recruiting": "校招",
+      "category": "化工材料",
+      "description": "负责工程塑料改性与配方验证，支持中试放大与客户技术对接",
+      "skills": [
+        "高分子材料",
+        "配方开发",
+        "性能测试",
+        "DSC/TGA"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "硕士及以上",
+          "degree_min": "硕士"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：高分子材料与工程、材料科学与工程",
+          "allowed": [
+            "高分子材料与工程",
+            "材料科学与工程"
+          ]
+        },
+        {
+          "field": "graduation_year",
+          "label": "限 2027 届",
+          "allowed": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "account-sz",
+      "title": "会计",
+      "employer": "鹏盛电子（示例）",
+      "employer_type": "民营企业",
+      "city": "深圳",
+      "salary": "8-12K·13薪",
+      "recruiting": "校招",
+      "category": "财务会计",
+      "description": "负责全盘账务处理、发票管理与月度申报，配合年度审计",
+      "skills": [
+        "会计",
+        "开票报税",
+        "财务软件",
+        "往来对账"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "本科及以上",
+          "degree_min": "本科"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：会计学、财务管理",
+          "allowed": [
+            "会计学",
+            "财务管理"
+          ]
+        },
+        {
+          "field": "graduation_year",
+          "label": "限 2027 届",
+          "allowed": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "be-sz",
+      "title": "Java 后端开发工程师",
+      "employer": "深云数科（示例）",
+      "employer_type": "民营企业",
+      "city": "深圳",
+      "salary": "18-28K·14薪",
+      "recruiting": "校招",
+      "category": "后端开发",
+      "description": "负责 SaaS 平台后端服务开发，参与接口设计与数据库优化",
+      "skills": [
+        "Java",
+        "Spring Cloud",
+        "MySQL",
+        "Redis"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "本科及以上",
+          "degree_min": "本科"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：计算机科学与技术、软件工程",
+          "allowed": [
+            "计算机科学与技术",
+            "软件工程"
+          ]
+        },
+        {
+          "field": "graduation_year",
+          "label": "限 2027 届",
+          "allowed": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vis-sz2",
+      "title": "视觉设计师",
+      "employer": "智造品牌（示例）",
+      "employer_type": "民营企业",
+      "city": "深圳",
+      "salary": "10-16K·13薪",
+      "recruiting": "校招",
+      "category": "视觉设计",
+      "description": "负责产品宣传视觉、展会物料与线上投放素材设计",
+      "skills": [
+        "Photoshop",
+        "Illustrator",
+        "C4D",
+        "品牌视觉"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "本科及以上",
+          "degree_min": "本科"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：视觉传达设计、艺术设计",
+          "allowed": [
+            "视觉传达设计",
+            "艺术设计"
+          ]
+        },
+        {
+          "field": "graduation_year",
+          "label": "限 2027 届",
+          "allowed": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ecom-hz",
+      "title": "电商运营专员",
+      "employer": "云集电商（示例）",
+      "employer_type": "民营企业",
+      "city": "杭州",
+      "salary": "8-13K·13薪",
+      "recruiting": "校招",
+      "category": "市场营销",
+      "description": "负责店铺活动报名、商品上下架与数据复盘，优化转化与客单价",
+      "skills": [
+        "电商运营",
+        "活动策划",
+        "数据分析",
+        "店铺推广"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "本科及以上",
+          "degree_min": "本科"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：市场营销、电子商务、工商管理",
+          "allowed": [
+            "市场营销",
+            "电子商务",
+            "工商管理"
+          ]
+        },
+        {
+          "field": "graduation_year",
+          "label": "限 2027 届",
+          "allowed": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "be-hz",
+      "title": "Java 后端开发工程师",
+      "employer": "栖云科技（示例）",
+      "employer_type": "民营企业",
+      "city": "杭州",
+      "salary": "18-30K·15薪",
+      "recruiting": "校招",
+      "category": "后端开发",
+      "description": "负责交易链路后端开发与高并发优化，参与服务治理与稳定性建设",
+      "skills": [
+        "Java",
+        "Spring Boot",
+        "MQ",
+        "高并发"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "本科及以上",
+          "degree_min": "本科"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：计算机科学与技术、软件工程",
+          "allowed": [
+            "计算机科学与技术",
+            "软件工程"
+          ]
+        },
+        {
+          "field": "graduation_year",
+          "label": "限 2027 届",
+          "allowed": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "da-hz",
+      "title": "数据分析师",
+      "employer": "数澜分析（示例）",
+      "employer_type": "民营企业",
+      "city": "杭州",
+      "salary": "13-20K·14薪",
+      "recruiting": "校招",
+      "category": "数据分析",
+      "description": "负责业务指标体系搭建与专题分析，输出运营策略建议并跟踪效果",
+      "skills": [
+        "SQL",
+        "Python",
+        "指标体系",
+        "可视化"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "本科及以上",
+          "degree_min": "本科"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：统计学、数据科学与大数据技术、数学与应用数学",
+          "allowed": [
+            "统计学",
+            "数据科学与大数据技术",
+            "数学与应用数学"
+          ]
+        },
+        {
+          "field": "graduation_year",
+          "label": "限 2027 届",
+          "allowed": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mech-gz",
+      "title": "结构设计工程师",
+      "employer": "粤机装备（示例）",
+      "employer_type": "民营企业",
+      "city": "广州",
+      "salary": "11-17K·14薪",
+      "recruiting": "校招",
+      "category": "机械工程",
+      "description": "负责钣金与机加结构设计，输出工程图并跟进样机装配调试",
+      "skills": [
+        "SolidWorks",
+        "钣金设计",
+        "工程图",
+        "样机调试"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "本科及以上",
+          "degree_min": "本科"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：机械设计制造及其自动化、机械工程",
+          "allowed": [
+            "机械设计制造及其自动化",
+            "机械工程"
+          ]
+        },
+        {
+          "field": "graduation_year",
+          "label": "限 2027 届",
+          "allowed": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hr-gz",
+      "title": "人力资源专员",
+      "employer": "粤商控股（示例）",
+      "employer_type": "地方国企",
+      "city": "广州",
+      "salary": "8-11K·13薪",
+      "recruiting": "校招",
+      "category": "人力资源",
+      "description": "负责招聘执行、入离职办理与员工档案管理，协助组织员工活动",
+      "skills": [
+        "招聘执行",
+        "员工关系",
+        "档案管理",
+        "社保办理"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "本科及以上",
+          "degree_min": "本科"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：人力资源管理、工商管理、劳动与社会保障",
+          "allowed": [
+            "人力资源管理",
+            "工商管理",
+            "劳动与社会保障"
+          ]
+        },
+        {
+          "field": "graduation_year",
+          "label": "限 2027 届",
+          "allowed": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nurse-gz",
+      "title": "护理师",
+      "employer": "粤康医疗中心（示例）",
+      "employer_type": "事业单位",
+      "city": "广州",
+      "salary": "8-12K·13薪",
+      "recruiting": "校招",
+      "category": "医学护理",
+      "description": "负责门诊与病区护理工作，执行医嘱并开展健康宣教",
+      "skills": [
+        "基础护理",
+        "医嘱执行",
+        "健康宣教",
+        "护理文书"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "大专及以上",
+          "degree_min": "大专"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：护理学、护理",
+          "allowed": [
+            "护理学",
+            "护理"
+          ]
+        },
+        {
+          "field": "graduation_year",
+          "label": "限 2027 届",
+          "allowed": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "be-cd",
+      "title": "后端开发工程师",
+      "employer": "天府智联（示例）",
+      "employer_type": "民营企业",
+      "city": "成都",
+      "salary": "15-22K·14薪",
+      "recruiting": "校招",
+      "category": "后端开发",
+      "description": "负责物联网平台服务端开发，处理设备数据接入与告警规则引擎",
+      "skills": [
+        "Java",
+        "Netty",
+        "MySQL",
+        "MQTT"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "本科及以上",
+          "degree_min": "本科"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：计算机科学与技术、软件工程、物联网工程",
+          "allowed": [
+            "计算机科学与技术",
+            "软件工程",
+            "物联网工程"
+          ]
+        },
+        {
+          "field": "graduation_year",
+          "label": "限 2027 届",
+          "allowed": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mkt-cd",
+      "title": "市场推广专员",
+      "employer": "锦城文旅（示例）",
+      "employer_type": "地方国企",
+      "city": "成都",
+      "salary": "7-10K·13薪",
+      "recruiting": "校招",
+      "category": "市场营销",
+      "description": "负责文旅项目线上线下推广与异业合作，策划节庆主题活动",
+      "skills": [
+        "市场推广",
+        "活动执行",
+        "异业合作",
+        "文案"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "本科及以上",
+          "degree_min": "本科"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：市场营销、广告学、旅游管理",
+          "allowed": [
+            "市场营销",
+            "广告学",
+            "旅游管理"
+          ]
+        },
+        {
+          "field": "graduation_year",
+          "label": "限 2027 届",
+          "allowed": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "account-cd",
+      "title": "会计",
+      "employer": "蜀兴建设（示例）",
+      "employer_type": "地方国企",
+      "city": "成都",
+      "salary": "8-11K·13薪",
+      "recruiting": "校招",
+      "category": "财务会计",
+      "description": "负责项目成本归集与账务处理，编制项目财务报表",
+      "skills": [
+        "会计",
+        "成本归集",
+        "项目核算",
+        "Excel"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "本科及以上",
+          "degree_min": "本科"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：会计学、财务管理",
+          "allowed": [
+            "会计学",
+            "财务管理"
+          ]
+        },
+        {
+          "field": "graduation_year",
+          "label": "限 2027 届",
+          "allowed": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fe-wh",
+      "title": "前端开发工程师",
+      "employer": "光谷数创（示例）",
+      "employer_type": "民营企业",
+      "city": "武汉",
+      "salary": "13-19K·14薪",
+      "recruiting": "校招",
+      "category": "前端开发",
+      "description": "负责小程序与 H5 页面开发，配合后端完成接口联调与埋点",
+      "skills": [
+        "Vue",
+        "小程序",
+        "Vite",
+        "埋点"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "本科及以上",
+          "degree_min": "本科"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：计算机科学与技术、软件工程、数字媒体技术",
+          "allowed": [
+            "计算机科学与技术",
+            "软件工程",
+            "数字媒体技术"
+          ]
+        },
+        {
+          "field": "graduation_year",
+          "label": "限 2027 届",
+          "allowed": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mech-wh",
+      "title": "机械工艺工程师",
+      "employer": "江城重工（示例）",
+      "employer_type": "地方国企",
+      "city": "武汉",
+      "salary": "10-15K·14薪",
+      "recruiting": "校招",
+      "category": "机械工程",
+      "description": "负责焊接与装配工艺编制，处理现场工艺异常并推进改善",
+      "skills": [
+        "焊接工艺",
+        "装配工艺",
+        "工艺文件",
+        "现场改善"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "本科及以上",
+          "degree_min": "本科"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：机械工程、材料成型及控制工程",
+          "allowed": [
+            "机械工程",
+            "材料成型及控制工程"
+          ]
+        },
+        {
+          "field": "graduation_year",
+          "label": "限 2027 届",
+          "allowed": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hr-wh",
+      "title": "人事专员",
+      "employer": "楚才人力（示例）",
+      "employer_type": "民营企业",
+      "city": "武汉",
+      "salary": "7-10K·13薪",
+      "recruiting": "校招",
+      "category": "人力资源",
+      "description": "负责招聘渠道维护、面试安排与员工考勤核算",
+      "skills": [
+        "招聘",
+        "考勤核算",
+        "员工关系",
+        "Office"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "本科及以上",
+          "degree_min": "本科"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：人力资源管理、行政管理、工商管理",
+          "allowed": [
+            "人力资源管理",
+            "行政管理",
+            "工商管理"
+          ]
+        },
+        {
+          "field": "graduation_year",
+          "label": "限 2027 届",
+          "allowed": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "account-nj",
+      "title": "会计",
+      "employer": "金陵商贸（示例）",
+      "employer_type": "地方国企",
+      "city": "南京",
+      "salary": "8-12K·13薪",
+      "recruiting": "校招",
+      "category": "财务会计",
+      "description": "负责商贸业务账务处理、进项发票认证与月度结账",
+      "skills": [
+        "会计",
+        "发票认证",
+        "月度结账",
+        "财务软件"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "本科及以上",
+          "degree_min": "本科"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：会计学、财务管理",
+          "allowed": [
+            "会计学",
+            "财务管理"
+          ]
+        },
+        {
+          "field": "graduation_year",
+          "label": "限 2027 届",
+          "allowed": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "teacher-nj",
+      "title": "小学语文教师",
+      "employer": "建邺区教育局属小学（示例）",
+      "employer_type": "事业单位",
+      "city": "南京",
+      "salary": "9-13K·13薪",
+      "recruiting": "校招",
+      "category": "教师教育",
+      "description": "承担小学语文教学与班级管理，参与校本教研与家校沟通",
+      "skills": [
+        "语文教学",
+        "班级管理",
+        "教案设计",
+        "教师资格证"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "本科及以上",
+          "degree_min": "本科"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：汉语言文学、小学教育、教育学",
+          "allowed": [
+            "汉语言文学",
+            "小学教育",
+            "教育学"
+          ]
+        },
+        {
+          "field": "graduation_year",
+          "label": "限 2027 届",
+          "allowed": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "da-nj",
+      "title": "数据分析师",
+      "employer": "宁聚数据（示例）",
+      "employer_type": "民营企业",
+      "city": "南京",
+      "salary": "12-18K·14薪",
+      "recruiting": "校招",
+      "category": "数据分析",
+      "description": "负责政务与交通数据清洗分析，搭建看板并输出分析报告",
+      "skills": [
+        "SQL",
+        "Python",
+        "Tableau",
+        "统计分析"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "本科及以上",
+          "degree_min": "本科"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：统计学、数学与应用数学、计算机科学与技术",
+          "allowed": [
+            "统计学",
+            "数学与应用数学",
+            "计算机科学与技术"
+          ]
+        },
+        {
+          "field": "graduation_year",
+          "label": "限 2027 届",
+          "allowed": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mech-xa",
+      "title": "机械设计工程师",
+      "employer": "秦川机床（示例）",
+      "employer_type": "地方国企",
+      "city": "西安",
+      "salary": "11-16K·14薪",
+      "recruiting": "校招",
+      "category": "机械工程",
+      "description": "负责机床零部件结构设计与图纸校核，配合装配调试",
+      "skills": [
+        "机械设计",
+        "AutoCAD",
+        "公差分析",
+        "图纸校核"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "本科及以上",
+          "degree_min": "本科"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：机械设计制造及其自动化、机械工程",
+          "allowed": [
+            "机械设计制造及其自动化",
+            "机械工程"
+          ]
+        },
+        {
+          "field": "graduation_year",
+          "label": "限 2027 届",
+          "allowed": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "teacher-xa",
+      "title": "中学英语教师",
+      "employer": "雁塔区教育局属中学（示例）",
+      "employer_type": "事业单位",
+      "city": "西安",
+      "salary": "9-13K·13薪",
+      "recruiting": "校招",
+      "category": "教师教育",
+      "description": "承担初中英语教学与班主任工作，参与英语学科教研",
+      "skills": [
+        "英语教学",
+        "班主任",
+        "教研",
+        "教师资格证"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "本科及以上",
+          "degree_min": "本科"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：英语、英语教育、教育学",
+          "allowed": [
+            "英语",
+            "英语教育",
+            "教育学"
+          ]
+        },
+        {
+          "field": "graduation_year",
+          "label": "限 2027 届",
+          "allowed": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "qa-xa",
+      "title": "软件测试工程师",
+      "employer": "西软信息（示例）",
+      "employer_type": "民营企业",
+      "city": "西安",
+      "salary": "10-15K·13薪",
+      "recruiting": "校招",
+      "category": "软件测试",
+      "description": "负责 Web 系统功能测试与接口测试，编写用例并跟踪缺陷",
+      "skills": [
+        "功能测试",
+        "接口测试",
+        "用例设计",
+        "Jira"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "本科及以上",
+          "degree_min": "本科"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：软件工程、计算机科学与技术",
+          "allowed": [
+            "软件工程",
+            "计算机科学与技术"
+          ]
+        },
+        {
+          "field": "graduation_year",
+          "label": "限 2027 届",
+          "allowed": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "account-sz2",
+      "title": "会计（苏州）",
+      "employer": "苏创制造（示例）",
+      "employer_type": "民营企业",
+      "city": "苏州",
+      "salary": "8-11K·13薪",
+      "recruiting": "校招",
+      "category": "财务会计",
+      "description": "负责制造业务成本核算与费用报销审核，编制月度报表",
+      "skills": [
+        "成本核算",
+        "费用审核",
+        "报表编制",
+        "ERP"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "本科及以上",
+          "degree_min": "本科"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：会计学、财务管理",
+          "allowed": [
+            "会计学",
+            "财务管理"
+          ]
+        },
+        {
+          "field": "graduation_year",
+          "label": "限 2027 届",
+          "allowed": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "elec-sz",
+      "title": "电气工程师",
+      "employer": "苏电自动化（示例）",
+      "employer_type": "民营企业",
+      "city": "苏州",
+      "salary": "12-18K·14薪",
+      "recruiting": "校招",
+      "category": "电气工程",
+      "description": "负责电气原理图设计与 PLC 程序编写，参与设备调试",
+      "skills": [
+        "电气设计",
+        "PLC",
+        "Eplan",
+        "现场调试"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "本科及以上",
+          "degree_min": "本科"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：电气工程及其自动化、自动化",
+          "allowed": [
+            "电气工程及其自动化",
+            "自动化"
+          ]
+        },
+        {
+          "field": "graduation_year",
+          "label": "限 2027 届",
+          "allowed": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hr-sz2",
+      "title": "人力资源专员",
+      "employer": "苏才服务（示例）",
+      "employer_type": "民营企业",
+      "city": "苏州",
+      "salary": "7-10K·13薪",
+      "recruiting": "校招",
+      "category": "人力资源",
+      "description": "负责招聘执行与培训组织，维护员工关系与考勤数据",
+      "skills": [
+        "招聘",
+        "培训组织",
+        "考勤",
+        "沟通协调"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "本科及以上",
+          "degree_min": "本科"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：人力资源管理、工商管理",
+          "allowed": [
+            "人力资源管理",
+            "工商管理"
+          ]
+        },
+        {
+          "field": "graduation_year",
+          "label": "限 2027 届",
+          "allowed": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chem-tj",
+      "title": "化工工艺技术员",
+      "employer": "津沽化工（示例）",
+      "employer_type": "地方国企",
+      "city": "天津",
+      "salary": "9-13K·13薪",
+      "recruiting": "校招",
+      "category": "化工材料",
+      "description": "负责装置工艺参数监控与工艺文件维护，参与技改项目",
+      "skills": [
+        "化工工艺",
+        "DCS",
+        "工艺文件",
+        "安全操作"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "本科及以上",
+          "degree_min": "本科"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：化学工程与工艺、应用化学",
+          "allowed": [
+            "化学工程与工艺",
+            "应用化学"
+          ]
+        },
+        {
+          "field": "graduation_year",
+          "label": "限 2027 届",
+          "allowed": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "account-tj",
+      "title": "会计",
+      "employer": "津商集团（示例）",
+      "employer_type": "地方国企",
+      "city": "天津",
+      "salary": "7-11K·13薪",
+      "recruiting": "校招",
+      "category": "财务会计",
+      "description": "负责日常账务与税务申报，配合完成年度预算编制",
+      "skills": [
+        "会计",
+        "税务申报",
+        "预算编制",
+        "Excel"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "本科及以上",
+          "degree_min": "本科"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：会计学、财务管理",
+          "allowed": [
+            "会计学",
+            "财务管理"
+          ]
+        },
+        {
+          "field": "graduation_year",
+          "label": "限 2027 届",
+          "allowed": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "account-zz",
+      "title": "会计",
+      "employer": "中岳建投（示例）",
+      "employer_type": "地方国企",
+      "city": "郑州",
+      "salary": "7-10K·13薪",
+      "recruiting": "校招",
+      "category": "财务会计",
+      "description": "负责工程类账务处理与资金计划编制，配合项目审计",
+      "skills": [
+        "会计",
+        "资金计划",
+        "工程核算",
+        "审计配合"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "本科及以上",
+          "degree_min": "本科"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：会计学、财务管理",
+          "allowed": [
+            "会计学",
+            "财务管理"
+          ]
+        },
+        {
+          "field": "graduation_year",
+          "label": "限 2027 届",
+          "allowed": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "teacher-zz",
+      "title": "中学物理教师",
+      "employer": "金水区教育局属中学（示例）",
+      "employer_type": "事业单位",
+      "city": "郑州",
+      "salary": "8-12K·13薪",
+      "recruiting": "校招",
+      "category": "教师教育",
+      "description": "承担初中物理教学与实验课指导，参与学科教研活动",
+      "skills": [
+        "物理教学",
+        "实验指导",
+        "教研",
+        "教师资格证"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "本科及以上",
+          "degree_min": "本科"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：物理学、学科教学（物理）、教育学",
+          "allowed": [
+            "物理学",
+            "学科教学（物理）",
+            "教育学"
+          ]
+        },
+        {
+          "field": "graduation_year",
+          "label": "限 2027 届",
+          "allowed": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mech-cs2",
+      "title": "机械设计工程师",
+      "employer": "湘江智造（示例）",
+      "employer_type": "民营企业",
+      "city": "长沙",
+      "salary": "10-16K·14薪",
+      "recruiting": "校招",
+      "category": "机械工程",
+      "description": "负责工程机械部件结构设计与强度校核，跟进样机试验",
+      "skills": [
+        "机械设计",
+        "SolidWorks",
+        "强度校核",
+        "样机试验"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "本科及以上",
+          "degree_min": "本科"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：机械设计制造及其自动化、工程力学",
+          "allowed": [
+            "机械设计制造及其自动化",
+            "工程力学"
+          ]
+        },
+        {
+          "field": "graduation_year",
+          "label": "限 2027 届",
+          "allowed": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nurse-cs",
+      "title": "护士",
+      "employer": "湘雅康养中心（示例）",
+      "employer_type": "事业单位",
+      "city": "长沙",
+      "salary": "7-11K·13薪",
+      "recruiting": "校招",
+      "category": "医学护理",
+      "description": "负责康养中心老人日常护理与用药管理，记录护理文书",
+      "skills": [
+        "基础护理",
+        "用药管理",
+        "护理文书",
+        "沟通陪伴"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "大专及以上",
+          "degree_min": "大专"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：护理学、护理",
+          "allowed": [
+            "护理学",
+            "护理"
+          ]
+        },
+        {
+          "field": "graduation_year",
+          "label": "限 2027 届",
+          "allowed": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "teacher-hf",
+      "title": "小学英语教师",
+      "employer": "庐阳区教育局属小学（示例）",
+      "employer_type": "事业单位",
+      "city": "合肥",
+      "salary": "8-12K·13薪",
+      "recruiting": "校招",
+      "category": "教师教育",
+      "description": "承担小学英语教学与班级管理，参与英语社团活动组织",
+      "skills": [
+        "英语教学",
+        "班级管理",
+        "活动组织",
+        "教师资格证"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "本科及以上",
+          "degree_min": "本科"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：英语、小学教育、教育学",
+          "allowed": [
+            "英语",
+            "小学教育",
+            "教育学"
+          ]
+        },
+        {
+          "field": "graduation_year",
+          "label": "限 2027 届",
+          "allowed": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fe-hf",
+      "title": "前端开发工程师",
+      "employer": "合创软件（示例）",
+      "employer_type": "民营企业",
+      "city": "合肥",
+      "salary": "12-18K·14薪",
+      "recruiting": "校招",
+      "category": "前端开发",
+      "description": "负责管理后台与可视化大屏前端开发，优化交互体验",
+      "skills": [
+        "Vue",
+        "ECharts",
+        "TypeScript",
+        "可视化"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "本科及以上",
+          "degree_min": "本科"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：计算机科学与技术、软件工程",
+          "allowed": [
+            "计算机科学与技术",
+            "软件工程"
+          ]
+        },
+        {
+          "field": "graduation_year",
+          "label": "限 2027 届",
+          "allowed": [
+            "2027"
+          ]
         }
       ]
     }

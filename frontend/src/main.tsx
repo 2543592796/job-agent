@@ -231,7 +231,7 @@ function App() {
                 </div></div>)}
               {pendingChat && <div className="message user"><div>{pendingChat.message}</div></div>}
             </div>
-            <div className="suggestions">{['北京的后端岗位', '帮我推荐岗位', '只看校招', '怎样准备简历？'].map(question => <button key={question} disabled={busy} onClick={() => send(question)}>{question}</button>)}</div>
+            <div className="suggestions">{['北京的后端岗位', '上海的会计岗位', '成都的教师岗位', '只看校招'].map(question => <button key={question} disabled={busy} onClick={() => send(question)}>{question}</button>)}</div>
             <form className="composer" onSubmit={(e: FormEvent) => {e.preventDefault(); send(draft);}}>
               <input aria-label="求职问题" placeholder="问岗位条件、报名截止或简历准备…" value={draft} maxLength={400} onChange={e => setDraft(e.target.value)}/>
               <button className="send" aria-label="发送问题" disabled={!draft.trim() || busy}><Send size={16}/>发送</button>
