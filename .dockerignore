@@ -1,0 +1,9 @@
+.git
+.env
+.model.local.json
+.venv
+**/node_modules
+frontend/dist
+**/__pycache__
+**/*.sqlite*
+data/authorized.json

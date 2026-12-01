@@ -1,0 +1,81 @@
+{
+  "mode": "authorized",
+  "coverage": "职点迷津公开岗位列表首页 https://www.zhidianmijin.com.cn/jobs ，按岗位名称选取 3 个技术岗。仅用于本次考题评审。报名状态和完整条件待单位原公告核验。",
+  "collected_at": "2026-12-01T17:57:00+08:00",
+  "authorization_reference": "用户确认依据《职点迷津·全栈工程师实战考题》目标和提交第 3 项，限本次考题的岗位数据获取、推荐和评审交付。",
+  "jobs": [
+    {
+      "id": "7a309936-4236-56c3-c978-926f7b84a3f7",
+      "title": "AIGC算法工程师(J16805)",
+      "employer": "中金公司",
+      "employer_type": "央企",
+      "city": "深圳市",
+      "recruiting": "社招",
+      "category": "算法研发",
+      "description": "公开列表所列要求：硕士及以上；社招；数学、统计学、人工智能、计算机类。",
+      "skills": [],
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "硕士及以上",
+          "degree_min": "硕士"
+        }
+      ],
+      "requirements_reviewed": false,
+      "status": "unknown",
+      "deadline": "2027-12-31",
+      "source_page": "https://www.zhidianmijin.com.cn/jobs/7a309936-4236-56c3-c978-926f7b84a3f7",
+      "application_url": ""
+    },
+    {
+      "id": "014a5dc8-64eb-6d6b-f457-762106bfeae5",
+      "title": "大模型技术工程师",
+      "employer": "中国电气装备集团有限公司",
+      "employer_type": "央企",
+      "city": "上海市",
+      "recruiting": "类型待核实",
+      "category": "大模型研发",
+      "description": "公开列表所列要求：硕士。列表标注无固定截止日期。",
+      "skills": [],
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "硕士",
+          "allowed": [
+            "硕士"
+          ]
+        }
+      ],
+      "requirements_reviewed": false,
+      "status": "unknown",
+      "deadline": null,
+      "source_page": "https://www.zhidianmijin.com.cn/jobs/014a5dc8-64eb-6d6b-f457-762106bfeae5",
+      "application_url": ""
+    },
+    {
+      "id": "02e3dde0-5557-25d9-5d4d-9201a0ce7cde",
+      "title": "嵌入式软件开发",
+      "employer": "中国电气装备集团有限公司",
+      "employer_type": "央企",
+      "city": "许昌市",
+      "recruiting": "类型待核实",
+      "category": "嵌入式软件",
+      "description": "公开列表所列要求：硕士。列表标注无固定截止日期。",
+      "skills": [],
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "硕士",
+          "allowed": [
+            "硕士"
+          ]
+        }
+      ],
+      "requirements_reviewed": false,
+      "status": "unknown",
+      "deadline": null,
+      "source_page": "https://www.zhidianmijin.com.cn/jobs/02e3dde0-5557-25d9-5d4d-9201a0ce7cde",
+      "application_url": ""
+    }
+  ]
+}

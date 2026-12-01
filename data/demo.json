@@ -1,0 +1,480 @@
+{
+  "mode": "demo",
+  "coverage": "13 条合成测试岗位，覆盖北京、上海、深圳、广州、杭州和许昌的校招、实习与社招。",
+  "collected_at": "2026-12-01T18:20:00+08:00",
+  "jobs": [
+    {
+      "id": "backend-bj",
+      "title": "后端开发工程师",
+      "employer": "启岳数字科技（示例）",
+      "employer_type": "央企",
+      "city": "北京",
+      "recruiting": "校招",
+      "category": "软件开发",
+      "description": "参与内部平台接口开发、关系数据库设计和测试",
+      "skills": [
+        "Python",
+        "FastAPI",
+        "SQL"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "本科及以上",
+          "degree_min": "本科"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：计算机科学与技术、软件工程",
+          "allowed": [
+            "计算机科学与技术",
+            "软件工程"
+          ]
+        },
+        {
+          "field": "graduation_year",
+          "label": "限 2027 届",
+          "allowed": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "frontend-sh",
+      "title": "前端开发工程师",
+      "employer": "云帆信息技术（示例）",
+      "employer_type": "地方国企",
+      "city": "上海",
+      "recruiting": "校招",
+      "category": "软件开发",
+      "description": "参与可视化看板、前端组件和接口联调",
+      "skills": [
+        "React",
+        "TypeScript",
+        "可视化"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "本科及以上",
+          "degree_min": "本科"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：计算机科学与技术、软件工程",
+          "allowed": [
+            "计算机科学与技术",
+            "软件工程"
+          ]
+        },
+        {
+          "field": "graduation_year",
+          "label": "限 2027 届",
+          "allowed": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "data-sz",
+      "title": "数据分析实习生",
+      "employer": "锦河数据服务（示例）",
+      "employer_type": "央企",
+      "city": "深圳",
+      "recruiting": "实习",
+      "category": "数据分析",
+      "description": "构建业务报表，协助数据清洗与分析",
+      "skills": [
+        "Python",
+        "SQL",
+        "数据分析"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "本科及以上",
+          "degree_min": "本科"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：计算机科学与技术、统计学",
+          "allowed": [
+            "计算机科学与技术",
+            "统计学"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "test-bj",
+      "title": "软件测试工程师",
+      "employer": "北辰智造（示例）",
+      "employer_type": "地方国企",
+      "city": "北京",
+      "recruiting": "校招",
+      "category": "软件开发",
+      "description": "编写接口自动化测试并分析缺陷",
+      "skills": [
+        "Python",
+        "自动化测试",
+        "接口"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "本科及以上",
+          "degree_min": "本科"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：计算机科学与技术、软件工程",
+          "allowed": [
+            "计算机科学与技术",
+            "软件工程"
+          ]
+        },
+        {
+          "field": "graduation_year",
+          "label": "限 2027 届",
+          "allowed": [
+            "2027"
+          ]
+        },
+        {
+          "field": "confirmed_conditions",
+          "label": "可完成北京现场笔试"
+        }
+      ]
+    },
+    {
+      "id": "research-bj",
+      "title": "算法研发工程师",
+      "employer": "远航智能研究院（示例）",
+      "employer_type": "央企",
+      "city": "北京",
+      "recruiting": "校招",
+      "category": "软件开发",
+      "description": "负责机器学习模型和深度学习实验",
+      "skills": [
+        "Python",
+        "PyTorch",
+        "算法"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "硕士及以上",
+          "degree_min": "硕士"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：计算机科学与技术、软件工程",
+          "allowed": [
+            "计算机科学与技术",
+            "软件工程"
+          ]
+        },
+        {
+          "field": "graduation_year",
+          "label": "限 2027 届",
+          "allowed": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "platform-bj",
+      "title": "平台开发实习生",
+      "employer": "海川信息研究院（示例）",
+      "employer_type": "央企",
+      "city": "北京",
+      "recruiting": "实习",
+      "category": "软件开发",
+      "description": "负责平台开发和接口测试",
+      "skills": [
+        "Python",
+        "SQL"
+      ],
+      "status": "unknown",
+      "deadline": null,
+      "requirements_reviewed": false,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "本科及以上",
+          "degree_min": "本科"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：计算机科学与技术、软件工程",
+          "allowed": [
+            "计算机科学与技术",
+            "软件工程"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "electrical-gz",
+      "title": "电气设计工程师",
+      "employer": "澄海装备集团（示例）",
+      "employer_type": "央企",
+      "city": "广州",
+      "recruiting": "校招",
+      "category": "电气工程",
+      "description": "参与电气设备选型和电路设计",
+      "skills": [
+        "电路设计",
+        "AutoCAD"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "本科及以上",
+          "degree_min": "本科"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：电气工程及其自动化",
+          "allowed": [
+            "电气工程及其自动化"
+          ]
+        },
+        {
+          "field": "graduation_year",
+          "label": "限 2027 届",
+          "allowed": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "data-bj-closed",
+      "title": "数据工程师",
+      "employer": "博原能源（示例）",
+      "employer_type": "地方国企",
+      "city": "北京",
+      "recruiting": "校招",
+      "category": "数据分析",
+      "description": "参与数据质量监控和 ETL 开发",
+      "skills": [
+        "Python",
+        "SQL",
+        "ETL"
+      ],
+      "status": "closed",
+      "deadline": "2026-11-01",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "本科及以上",
+          "degree_min": "本科"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：计算机科学与技术",
+          "allowed": [
+            "计算机科学与技术"
+          ]
+        },
+        {
+          "field": "graduation_year",
+          "label": "限 2027 届",
+          "allowed": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "backend-hz-intern",
+      "title": "Java 后端实习生",
+      "employer": "松舟应用实验室（示例）",
+      "employer_type": "地方国企",
+      "city": "杭州",
+      "recruiting": "实习",
+      "category": "软件开发",
+      "description": "维护订单查询接口，编写分页测试并记录慢查询。",
+      "skills": [
+        "Java",
+        "Spring Boot",
+        "MySQL"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "本科及以上",
+          "degree_min": "本科"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：软件工程、计算机科学与技术",
+          "allowed": [
+            "软件工程",
+            "计算机科学与技术"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "llm-sh-campus",
+      "title": "大模型应用研发工程师",
+      "employer": "浦禾智能技术（示例）",
+      "employer_type": "地方国企",
+      "city": "上海",
+      "recruiting": "校招",
+      "category": "大模型研发",
+      "description": "评估知识库问答的召回效果，分析错误引用，维护离线评测集。",
+      "skills": [
+        "RAG",
+        "检索评测",
+        "Python"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "硕士及以上",
+          "degree_min": "硕士"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：人工智能、计算机科学与技术",
+          "allowed": [
+            "人工智能",
+            "计算机科学与技术"
+          ]
+        },
+        {
+          "field": "graduation_year",
+          "label": "限 2027 届",
+          "allowed": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "llm-sh-review",
+      "title": "大模型评测工程师",
+      "employer": "衡舟研究中心（示例）",
+      "employer_type": "地方国企",
+      "city": "上海",
+      "recruiting": "校招",
+      "category": "大模型研发",
+      "description": "复核检索问答结果，整理漏召回和引用错误样本。招聘窗口待确认。",
+      "skills": [
+        "RAG",
+        "检索评测"
+      ],
+      "status": "unknown",
+      "deadline": null,
+      "requirements_reviewed": false,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "硕士及以上",
+          "degree_min": "硕士"
+        }
+      ]
+    },
+    {
+      "id": "embedded-xc-campus",
+      "title": "嵌入式固件开发工程师",
+      "employer": "颖河测控（示例）",
+      "employer_type": "地方国企",
+      "city": "许昌",
+      "recruiting": "校招",
+      "category": "嵌入式软件",
+      "description": "编写采样固件，定位串口丢帧并验证设备重连。",
+      "skills": [
+        "C",
+        "STM32",
+        "FreeRTOS"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "硕士及以上",
+          "degree_min": "硕士"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：电子信息工程、控制工程",
+          "allowed": [
+            "电子信息工程",
+            "控制工程"
+          ]
+        },
+        {
+          "field": "graduation_year",
+          "label": "限 2027 届",
+          "allowed": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aigc-sz-social",
+      "title": "生成式算法工程师",
+      "employer": "湾桥智能图像（示例）",
+      "employer_type": "地方国企",
+      "city": "深圳",
+      "recruiting": "社招",
+      "category": "算法研发",
+      "description": "训练图像检索模型，分析离线误检并复核上线阈值。",
+      "skills": [
+        "PyTorch",
+        "图像检索",
+        "算法评估"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "硕士及以上",
+          "degree_min": "硕士"
+        },
+        {
+          "field": "experience_years",
+          "label": "至少 2 年工作经验",
+          "years_min": 2
+        }
+      ]
+    }
+  ]
+}

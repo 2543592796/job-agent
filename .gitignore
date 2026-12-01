@@ -1,0 +1,12 @@
+.env
+.model.local.json
+*.sqlite*
+__pycache__/
+.venv/
+node_modules/
+.npm-cache/
+frontend/dist/
+/data/authorized.json
+windows-release.zip
+*.zip
+runtime/
