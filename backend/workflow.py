@@ -11,7 +11,7 @@ from typing_extensions import TypedDict
 
 from backend.domain import Preferences, Profile
 from backend.llm import Plan
-from backend.matching import ROLE_ALIASES, answer, question_intent
+from backend.matching import ROLE_ALIASES, answer, question_intent, salary_intent
 
 FILTER_ALIASES = {
     'role': ROLE_ALIASES,
@@ -46,6 +46,12 @@ def preference_updates(message, options):
             if city in message:
                 updates['city'] = city
                 break
+    if any(word in message for word in ('薪资不限', '不限薪资', '薪资都行', '工资都行')):
+        updates['salary_min'] = None
+    elif not AMBIGUOUS_ROLE.search(message):
+        salary = salary_intent(message)
+        if salary:
+            updates['salary_min'] = salary
     return updates
 
 
@@ -111,7 +117,7 @@ class CareerWorkflow:
         resume = state['resume']
         options = dict(self.options)
         for field, value in state['preferences'].items():
-            if value and value not in options[field]:
+            if field in options and value and value not in options[field]:
                 options[field] = [*options[field], value]
         return {
             'profile': state['profile'], 'preferences': state['preferences'], 'messages': state['messages'],

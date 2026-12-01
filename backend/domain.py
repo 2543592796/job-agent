@@ -20,6 +20,7 @@ class Profile(BaseModel):
 class Preferences(BaseModel):
     role: str = Field(default='', max_length=60)
     city: str = Field(default='', max_length=30)
+    salary_min: int | None = Field(default=None, ge=0, le=1000000)
     recruiting: Recruiting | Literal[''] = ''
     employer_type: str = Field(default='', max_length=20)
 
@@ -52,6 +53,7 @@ class Job(BaseModel):
     employer: str = Field(min_length=1, max_length=100)
     employer_type: str = Field(min_length=1, max_length=20)
     city: str = Field(min_length=1, max_length=30)
+    salary: str = Field(default='', max_length=40)
     recruiting: Recruiting | Literal['类型待核实']
     category: str = Field(min_length=1, max_length=60)
     description: str = Field(min_length=1, max_length=2000)

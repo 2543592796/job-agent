@@ -1,6 +1,6 @@
 {
   "mode": "demo",
-  "coverage": "13 条合成测试岗位，覆盖北京、上海、深圳、广州、杭州和许昌的校招、实习与社招。",
+  "coverage": "17 条合成测试岗位，覆盖北京、上海、深圳、广州、杭州和许昌的校招、实习与社招，含薪资区间。",
   "collected_at": "2026-12-01T18:20:00+08:00",
   "jobs": [
     {
@@ -41,7 +41,8 @@
             "2027"
           ]
         }
-      ]
+      ],
+      "salary": "18-28K·14薪"
     },
     {
       "id": "frontend-sh",
@@ -81,7 +82,8 @@
             "2027"
           ]
         }
-      ]
+      ],
+      "salary": "15-25K·14薪"
     },
     {
       "id": "data-sz",
@@ -114,7 +116,8 @@
             "统计学"
           ]
         }
-      ]
+      ],
+      "salary": "200-300 元/天"
     },
     {
       "id": "test-bj",
@@ -158,7 +161,8 @@
           "field": "confirmed_conditions",
           "label": "可完成北京现场笔试"
         }
-      ]
+      ],
+      "salary": "12-20K·14薪"
     },
     {
       "id": "research-bj",
@@ -198,7 +202,8 @@
             "2027"
           ]
         }
-      ]
+      ],
+      "salary": "25-40K·15薪"
     },
     {
       "id": "platform-bj",
@@ -230,7 +235,8 @@
             "软件工程"
           ]
         }
-      ]
+      ],
+      "salary": "200-300 元/天"
     },
     {
       "id": "electrical-gz",
@@ -268,7 +274,8 @@
             "2027"
           ]
         }
-      ]
+      ],
+      "salary": "13-22K·14薪"
     },
     {
       "id": "data-bj-closed",
@@ -307,7 +314,8 @@
             "2027"
           ]
         }
-      ]
+      ],
+      "salary": "18-28K·14薪"
     },
     {
       "id": "backend-hz-intern",
@@ -340,7 +348,8 @@
             "计算机科学与技术"
           ]
         }
-      ]
+      ],
+      "salary": "200-300 元/天"
     },
     {
       "id": "llm-sh-campus",
@@ -380,7 +389,8 @@
             "2027"
           ]
         }
-      ]
+      ],
+      "salary": "25-40K·15薪"
     },
     {
       "id": "llm-sh-review",
@@ -404,7 +414,8 @@
           "label": "硕士及以上",
           "degree_min": "硕士"
         }
-      ]
+      ],
+      "salary": "25-40K·15薪"
     },
     {
       "id": "embedded-xc-campus",
@@ -444,7 +455,8 @@
             "2027"
           ]
         }
-      ]
+      ],
+      "salary": "13-22K·14薪"
     },
     {
       "id": "aigc-sz-social",
@@ -473,6 +485,150 @@
           "field": "experience_years",
           "label": "至少 2 年工作经验",
           "years_min": 2
+        }
+      ],
+      "salary": "25-40K·14薪"
+    },
+    {
+      "id": "java-backend-bj",
+      "title": "Java 后端开发工程师",
+      "employer": "京华数智（示例）",
+      "employer_type": "央企",
+      "city": "北京",
+      "salary": "20-30K·15薪",
+      "recruiting": "校招",
+      "category": "后端开发",
+      "description": "负责交易与订单系统的 Java 服务开发，参与 Spring Boot 微服务拆分和接口性能优化",
+      "skills": [
+        "Java",
+        "Spring Boot",
+        "MySQL",
+        "Redis"
+      ],
+      "status": "open",
+      "deadline": "2027-11-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "本科及以上",
+          "degree_min": "本科"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：计算机科学与技术、软件工程",
+          "allowed": [
+            "计算机科学与技术",
+            "软件工程"
+          ]
+        },
+        {
+          "field": "graduation_year",
+          "label": "限 2027 届",
+          "allowed": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "server-bj",
+      "title": "服务端开发工程师",
+      "employer": "云枢科技（示例）",
+      "employer_type": "地方国企",
+      "city": "北京",
+      "salary": "18-26K·14薪",
+      "recruiting": "校招",
+      "category": "后端开发",
+      "description": "参与云管平台服务端研发，负责 REST 接口、任务调度和数据库设计",
+      "skills": [
+        "Java",
+        "Go",
+        "PostgreSQL",
+        "Kafka"
+      ],
+      "status": "open",
+      "deadline": "2027-10-31",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "本科及以上",
+          "degree_min": "本科"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：计算机科学与技术、软件工程",
+          "allowed": [
+            "计算机科学与技术",
+            "软件工程"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "backend-intern-bj",
+      "title": "后端开发实习生",
+      "employer": "北辰智造（示例）",
+      "employer_type": "地方国企",
+      "city": "北京",
+      "salary": "250-350 元/天",
+      "recruiting": "实习",
+      "category": "后端开发",
+      "description": "参与内部管理系统后端接口开发与联调，每周到岗 4 天，可转正",
+      "skills": [
+        "Java",
+        "Spring Boot",
+        "MyBatis"
+      ],
+      "status": "open",
+      "deadline": "2027-06-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "本科及以上",
+          "degree_min": "本科"
+        },
+        {
+          "field": "major",
+          "label": "专业范围：软件工程、计算机科学与技术",
+          "allowed": [
+            "软件工程",
+            "计算机科学与技术"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "backend-social-bj",
+      "title": "后端开发工程师（社招）",
+      "employer": "海川信息研究院（示例）",
+      "employer_type": "央企",
+      "city": "北京",
+      "salary": "25-40K·15薪",
+      "recruiting": "社招",
+      "category": "后端开发",
+      "description": "负责高并发业务系统架构设计与实现，要求 3 年以上 Java 服务端经验",
+      "skills": [
+        "Java",
+        "分布式",
+        "MySQL",
+        "微服务"
+      ],
+      "status": "open",
+      "deadline": "2027-09-30",
+      "requirements_reviewed": true,
+      "requirements": [
+        {
+          "field": "degree",
+          "label": "本科及以上",
+          "degree_min": "本科"
+        },
+        {
+          "field": "experience_years",
+          "label": "3 年以上相关经验",
+          "years_min": 3
         }
       ]
     }
