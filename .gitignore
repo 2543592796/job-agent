@@ -10,3 +10,4 @@ frontend/dist/
 windows-release.zip
 *.zip
 runtime/
+.github/workflows/cvm.yml
