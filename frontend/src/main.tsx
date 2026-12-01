@@ -197,35 +197,7 @@ function App() {
             <p>当前筛选下没有岗位，换个方向或城市试试，也可以直接在右侧对话里说「北京的后端岗位」。</p></div>}
         </section>
 
-        <aside className="sidebar" aria-label="求职对话与简历设置">
-          <section className="panel chat">
-            <div className="chat-heading"><PanelTitle icon={<Sparkles size={18}/>}>求职对话</PanelTitle>{state.selected && <span className="muted">正在讨论选中的岗位</span>}</div>
-            <div ref={chatRef} className="chat-log" role="log" aria-label="对话记录">
-              <div className="message agent"><span className="avatar"><Sparkles size={16}/></span><div>你好！可以先告诉我你想找什么岗位，也可以导入简历，从左侧推荐里进一步筛选。</div></div>
-              {state.messages.map((entry, i) => <div className={`message ${entry.role}`} key={`${i}-${entry.role}`}>
-                {entry.role === 'agent' && <span className="avatar"><Sparkles size={16}/></span>}
-                <div>{entry.model_assisted && <small>AI 模型辅助</small>}{entry.text}
-                  {entry.grounding && <section className="rag-summary" aria-label="DeepSeek 检索解读">
-                    <strong>DeepSeek 检索解读</strong><p>{entry.grounding.summary}</p>
-                    <ul>{entry.grounding.sources.map(source => <li key={source.id}>
-                      {Object.values(state.results).some(jobs => jobs.some(job => job.id === source.id)) ?
-                        <button type="button" className="text-button" onClick={() => showSource(source.id)}>{source.title}</button> : source.title}
-                    </li>)}</ul>
-                  </section>}
-                </div></div>)}
-              {pendingChat && <div className="message user"><div>{pendingChat.message}</div></div>}
-            </div>
-            <div className="suggestions">{['北京的后端岗位', '上海的会计岗位', '成都的教师岗位', '只看校招'].map(question => <button key={question} disabled={busy} onClick={() => send(question)}>{question}</button>)}</div>
-            <form className="composer" onSubmit={(e: FormEvent) => {e.preventDefault(); send(draft);}}>
-              <input aria-label="求职问题" placeholder="问岗位条件或报名截止…" value={draft} maxLength={400} onChange={e => setDraft(e.target.value)}/>
-              <button className="send" aria-label="发送问题" disabled={!draft.trim() || busy}><Send size={16}/>发送</button>
-            </form>
-            {pendingChat && <p className="chat-status" role="status">正在处理你的问题…</p>}
-            {chatFailure && <div className="chat-error" role="alert"><span>{chatFailure.reason}</span><button className="text-button" disabled={busy} onClick={() => send(chatFailure.question.message, chatFailure.question.jobId)}>重试发送</button></div>}
-            {!pendingChat && !chatFailure && state.messages.at(-1)?.intent === 'search' && <a className="chat-result-link" href="#matches" onClick={() => setGroup(visibleResult(state.results))}>查看左侧岗位结果</a>}
-            {state.model.configured && <label className="model-opt-in"><input type="checkbox" checked={allowModel} onChange={e => setAllowModel(e.target.checked)}/>允许模型辅助对话。本轮消息、筛选条件及检索命中的证据片段会发送给模型。请勿填写个人信息。</label>}
-          </section>
-
+        <aside className="sidebar" aria-label="简历、求职对话与偏好设置">
           <section className="panel side-panel">
             <PanelTitle icon={<FileText size={17}/>}>简历知识库</PanelTitle>
             <input ref={fileRef} type="file" accept=".pdf,.docx,.txt,.md" hidden onChange={e => { upload(e.target.files?.[0]); e.target.value = ''; }}/>
@@ -254,6 +226,34 @@ function App() {
                 : '未识别到明确意向，可在下方选择目标岗位。'}</p>}
             </div>}
             <p className="muted privacy"><ShieldCheck size={14}/>会话有效期 24 小时，可随时清除。请先移除不必要的身份信息。</p>
+          </section>
+
+          <section className="panel chat">
+            <div className="chat-heading"><PanelTitle icon={<Sparkles size={18}/>}>求职对话</PanelTitle>{state.selected && <span className="muted">正在讨论选中的岗位</span>}</div>
+            <div ref={chatRef} className="chat-log" role="log" aria-label="对话记录">
+              <div className="message agent"><span className="avatar"><Sparkles size={16}/></span><div>你好！可以先告诉我你想找什么岗位，也可以导入简历，从左侧推荐里进一步筛选。</div></div>
+              {state.messages.map((entry, i) => <div className={`message ${entry.role}`} key={`${i}-${entry.role}`}>
+                {entry.role === 'agent' && <span className="avatar"><Sparkles size={16}/></span>}
+                <div>{entry.model_assisted && <small>AI 模型辅助</small>}{entry.text}
+                  {entry.grounding && <section className="rag-summary" aria-label="DeepSeek 检索解读">
+                    <strong>DeepSeek 检索解读</strong><p>{entry.grounding.summary}</p>
+                    <ul>{entry.grounding.sources.map(source => <li key={source.id}>
+                      {Object.values(state.results).some(jobs => jobs.some(job => job.id === source.id)) ?
+                        <button type="button" className="text-button" onClick={() => showSource(source.id)}>{source.title}</button> : source.title}
+                    </li>)}</ul>
+                  </section>}
+                </div></div>)}
+              {pendingChat && <div className="message user"><div>{pendingChat.message}</div></div>}
+            </div>
+            <div className="suggestions">{['北京的后端岗位', '上海的会计岗位', '成都的教师岗位', '只看校招'].map(question => <button key={question} disabled={busy} onClick={() => send(question)}>{question}</button>)}</div>
+            <form className="composer" onSubmit={(e: FormEvent) => {e.preventDefault(); send(draft);}}>
+              <input aria-label="求职问题" placeholder="问岗位条件或报名截止…" value={draft} maxLength={400} onChange={e => setDraft(e.target.value)}/>
+              <button className="send" aria-label="发送问题" disabled={!draft.trim() || busy}><Send size={16}/>发送</button>
+            </form>
+            {pendingChat && <p className="chat-status" role="status">正在处理你的问题…</p>}
+            {chatFailure && <div className="chat-error" role="alert"><span>{chatFailure.reason}</span><button className="text-button" disabled={busy} onClick={() => send(chatFailure.question.message, chatFailure.question.jobId)}>重试发送</button></div>}
+            {!pendingChat && !chatFailure && state.messages.at(-1)?.intent === 'search' && <a className="chat-result-link" href="#matches" onClick={() => setGroup(visibleResult(state.results))}>查看左侧岗位结果</a>}
+            {state.model.configured && <label className="model-opt-in"><input type="checkbox" checked={allowModel} onChange={e => setAllowModel(e.target.checked)}/>允许模型辅助对话。本轮消息、筛选条件及检索命中的证据片段会发送给模型。请勿填写个人信息。</label>}
           </section>
 
           <section className="panel side-panel">
